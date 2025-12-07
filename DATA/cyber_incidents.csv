@@ -1,0 +1,501 @@
+date,incident_type,severity,status,description,reported_by,created_at
+2025-10-03,Malware,High,Resolved,Automated alert sequence #5817 detected on server cluster B.,admin,2025-10-03 17:43:37
+2025-08-22,Ransomware,Medium,Investigating,Automated alert sequence #7723 detected on server cluster C.,alice_k,2025-08-22 17:43:37
+2025-10-09,Phishing,High,Closed,Automated alert sequence #9779 detected on server cluster C.,admin,2025-10-09 17:43:37
+2025-11-24,DDoS,High,Resolved,Automated alert sequence #3489 detected on server cluster A.,jsmith,2025-11-24 17:43:37
+2025-10-03,Phishing,Critical,Closed,Automated alert sequence #4888 detected on server cluster B.,bdoe,2025-10-03 17:43:37
+2025-01-18,DDoS,High,Closed,Automated alert sequence #8801 detected on server cluster A.,bdoe,2025-01-18 17:43:37
+2025-09-01,Phishing,Medium,Open,Automated alert sequence #2173 detected on server cluster B.,alice_k,2025-09-01 17:43:37
+2025-05-16,Intrusion,Low,Closed,Automated alert sequence #4702 detected on server cluster A.,system_monitor,2025-05-16 17:43:37
+2025-10-04,Intrusion,Medium,Closed,Automated alert sequence #4662 detected on server cluster A.,alice_k,2025-10-04 17:43:37
+2025-09-24,Intrusion,High,Resolved,Automated alert sequence #9724 detected on server cluster A.,bdoe,2025-09-24 17:43:37
+2025-09-09,SQL Injection,High,Resolved,Automated alert sequence #3230 detected on server cluster A.,rohit_r,2025-09-09 17:43:37
+2025-04-27,Intrusion,Critical,Investigating,Automated alert sequence #3663 detected on server cluster A.,admin,2025-04-27 17:43:37
+2025-05-20,Phishing,High,Closed,Automated alert sequence #9081 detected on server cluster A.,alice_k,2025-05-20 17:43:37
+2025-06-18,Phishing,Low,Open,Automated alert sequence #8034 detected on server cluster A.,system_monitor,2025-06-18 17:43:37
+2025-07-18,Ransomware,Critical,Open,Automated alert sequence #4266 detected on server cluster A.,jsmith,2025-07-18 17:43:37
+2025-07-03,Malware,Critical,Closed,Automated alert sequence #4692 detected on server cluster B.,system_monitor,2025-07-03 17:43:37
+2024-12-09,Phishing,Low,Investigating,Automated alert sequence #7818 detected on server cluster C.,jsmith,2024-12-09 17:43:37
+2025-05-05,Phishing,Medium,Open,Automated alert sequence #8614 detected on server cluster B.,system_monitor,2025-05-05 17:43:37
+2025-04-26,Ransomware,Critical,Closed,Automated alert sequence #6551 detected on server cluster B.,admin,2025-04-26 17:43:37
+2025-10-09,Intrusion,Critical,Resolved,Automated alert sequence #4763 detected on server cluster A.,system_monitor,2025-10-09 17:43:37
+2025-06-12,Malware,High,Closed,Automated alert sequence #4408 detected on server cluster C.,bdoe,2025-06-12 17:43:37
+2025-11-29,DDoS,Medium,Resolved,Automated alert sequence #6611 detected on server cluster B.,jsmith,2025-11-29 17:43:37
+2025-12-04,Phishing,Low,Investigating,Automated alert sequence #1121 detected on server cluster C.,admin,2025-12-04 17:43:37
+2025-09-13,Ransomware,Critical,Investigating,Automated alert sequence #7524 detected on server cluster A.,bdoe,2025-09-13 17:43:37
+2025-04-27,SQL Injection,Critical,Open,Automated alert sequence #8028 detected on server cluster A.,bdoe,2025-04-27 17:43:37
+2025-01-01,Ransomware,Critical,Closed,Automated alert sequence #6962 detected on server cluster C.,jsmith,2025-01-01 17:43:37
+2025-01-28,Ransomware,Critical,Open,Automated alert sequence #1316 detected on server cluster A.,admin,2025-01-28 17:43:37
+2025-05-04,SQL Injection,Medium,Closed,Automated alert sequence #6405 detected on server cluster C.,bdoe,2025-05-04 17:43:37
+2025-01-16,SQL Injection,Low,Resolved,Automated alert sequence #6768 detected on server cluster B.,system_monitor,2025-01-16 17:43:37
+2025-10-21,Ransomware,Critical,Investigating,Automated alert sequence #7723 detected on server cluster A.,jsmith,2025-10-21 17:43:37
+2025-01-09,Malware,Medium,Closed,Automated alert sequence #5042 detected on server cluster A.,jsmith,2025-01-09 17:43:37
+2025-01-31,Ransomware,Medium,Investigating,Automated alert sequence #9382 detected on server cluster A.,alice_k,2025-01-31 17:43:37
+2025-02-28,Ransomware,Critical,Resolved,Automated alert sequence #6251 detected on server cluster B.,alice_k,2025-02-28 17:43:37
+2025-11-24,Intrusion,Medium,Resolved,Automated alert sequence #6253 detected on server cluster A.,admin,2025-11-24 17:43:37
+2025-03-31,Phishing,Critical,Investigating,Automated alert sequence #4954 detected on server cluster C.,bdoe,2025-03-31 17:43:37
+2025-07-27,SQL Injection,Critical,Investigating,Automated alert sequence #4291 detected on server cluster C.,alice_k,2025-07-27 17:43:37
+2025-10-20,Ransomware,Low,Closed,Automated alert sequence #3413 detected on server cluster B.,rohit_r,2025-10-20 17:43:37
+2025-03-02,Malware,Low,Open,Automated alert sequence #1188 detected on server cluster B.,jsmith,2025-03-02 17:43:37
+2025-02-17,Phishing,Medium,Closed,Automated alert sequence #7168 detected on server cluster C.,rohit_r,2025-02-17 17:43:37
+2025-03-03,DDoS,High,Resolved,Automated alert sequence #6346 detected on server cluster C.,admin,2025-03-03 17:43:37
+2025-03-29,DDoS,High,Investigating,Automated alert sequence #1694 detected on server cluster B.,bdoe,2025-03-29 17:43:37
+2025-11-04,SQL Injection,Critical,Closed,Automated alert sequence #3140 detected on server cluster A.,alice_k,2025-11-04 17:43:37
+2025-08-06,Ransomware,Medium,Resolved,Automated alert sequence #2002 detected on server cluster C.,alice_k,2025-08-06 17:43:37
+2025-04-25,Ransomware,High,Resolved,Automated alert sequence #6611 detected on server cluster A.,rohit_r,2025-04-25 17:43:37
+2025-11-13,DDoS,High,Closed,Automated alert sequence #9796 detected on server cluster A.,alice_k,2025-11-13 17:43:37
+2025-09-11,DDoS,Medium,Open,Automated alert sequence #5350 detected on server cluster A.,rohit_r,2025-09-11 17:43:37
+2025-11-17,Malware,High,Resolved,Automated alert sequence #5686 detected on server cluster B.,bdoe,2025-11-17 17:43:37
+2025-07-02,DDoS,Medium,Closed,Automated alert sequence #7217 detected on server cluster A.,rohit_r,2025-07-02 17:43:37
+2025-09-22,Ransomware,Low,Investigating,Automated alert sequence #5837 detected on server cluster C.,rohit_r,2025-09-22 17:43:37
+2024-12-05,DDoS,High,Investigating,Automated alert sequence #8118 detected on server cluster B.,alice_k,2024-12-05 17:43:37
+2025-01-31,DDoS,High,Resolved,Automated alert sequence #9749 detected on server cluster C.,admin,2025-01-31 17:43:37
+2025-11-12,Ransomware,High,Resolved,Automated alert sequence #1273 detected on server cluster A.,bdoe,2025-11-12 17:43:37
+2025-07-30,Phishing,Medium,Closed,Automated alert sequence #2555 detected on server cluster C.,system_monitor,2025-07-30 17:43:37
+2025-07-05,Ransomware,Medium,Resolved,Automated alert sequence #5629 detected on server cluster C.,bdoe,2025-07-05 17:43:37
+2025-10-27,Malware,Medium,Closed,Automated alert sequence #6121 detected on server cluster B.,bdoe,2025-10-27 17:43:37
+2025-07-17,SQL Injection,Low,Investigating,Automated alert sequence #5814 detected on server cluster C.,system_monitor,2025-07-17 17:43:37
+2025-08-14,Intrusion,Low,Resolved,Automated alert sequence #7900 detected on server cluster C.,jsmith,2025-08-14 17:43:37
+2024-12-16,SQL Injection,Critical,Open,Automated alert sequence #8826 detected on server cluster A.,bdoe,2024-12-16 17:43:37
+2025-07-13,DDoS,High,Open,Automated alert sequence #1872 detected on server cluster B.,alice_k,2025-07-13 17:43:37
+2025-09-01,Malware,High,Closed,Automated alert sequence #6516 detected on server cluster C.,jsmith,2025-09-01 17:43:37
+2025-10-05,Malware,Low,Resolved,Automated alert sequence #3450 detected on server cluster C.,rohit_r,2025-10-05 17:43:37
+2025-02-05,Phishing,High,Investigating,Automated alert sequence #2268 detected on server cluster C.,rohit_r,2025-02-05 17:43:37
+2025-11-07,DDoS,Critical,Open,Automated alert sequence #8967 detected on server cluster A.,jsmith,2025-11-07 17:43:37
+2025-01-13,SQL Injection,High,Closed,Automated alert sequence #8582 detected on server cluster B.,alice_k,2025-01-13 17:43:37
+2025-07-05,Malware,High,Resolved,Automated alert sequence #1328 detected on server cluster C.,rohit_r,2025-07-05 17:43:37
+2025-03-14,SQL Injection,Medium,Closed,Automated alert sequence #7896 detected on server cluster B.,bdoe,2025-03-14 17:43:37
+2025-07-17,Malware,Medium,Investigating,Automated alert sequence #7702 detected on server cluster C.,rohit_r,2025-07-17 17:43:37
+2025-10-18,Intrusion,Medium,Closed,Automated alert sequence #6004 detected on server cluster B.,jsmith,2025-10-18 17:43:37
+2025-08-12,Phishing,Critical,Open,Automated alert sequence #4005 detected on server cluster B.,admin,2025-08-12 17:43:37
+2025-09-02,Phishing,Critical,Investigating,Automated alert sequence #3289 detected on server cluster A.,admin,2025-09-02 17:43:37
+2025-11-22,Malware,Critical,Open,Automated alert sequence #7307 detected on server cluster A.,rohit_r,2025-11-22 17:43:37
+2025-07-28,Malware,High,Open,Automated alert sequence #9774 detected on server cluster A.,admin,2025-07-28 17:43:37
+2024-12-18,Malware,Low,Open,Automated alert sequence #5795 detected on server cluster C.,jsmith,2024-12-18 17:43:37
+2025-10-10,Phishing,High,Resolved,Automated alert sequence #2431 detected on server cluster C.,jsmith,2025-10-10 17:43:37
+2025-08-16,SQL Injection,Low,Resolved,Automated alert sequence #6093 detected on server cluster C.,rohit_r,2025-08-16 17:43:37
+2025-07-18,SQL Injection,Critical,Investigating,Automated alert sequence #4470 detected on server cluster B.,jsmith,2025-07-18 17:43:37
+2025-09-02,SQL Injection,High,Open,Automated alert sequence #7748 detected on server cluster A.,admin,2025-09-02 17:43:37
+2024-12-30,Intrusion,Critical,Resolved,Automated alert sequence #3707 detected on server cluster B.,system_monitor,2024-12-30 17:43:37
+2025-11-14,Ransomware,Low,Closed,Automated alert sequence #5775 detected on server cluster C.,rohit_r,2025-11-14 17:43:37
+2024-12-06,Phishing,Low,Closed,Automated alert sequence #8183 detected on server cluster A.,bdoe,2024-12-06 17:43:37
+2025-01-26,Malware,Low,Investigating,Automated alert sequence #9113 detected on server cluster A.,system_monitor,2025-01-26 17:43:37
+2025-02-09,SQL Injection,High,Investigating,Automated alert sequence #4819 detected on server cluster A.,jsmith,2025-02-09 17:43:37
+2025-10-18,Ransomware,Medium,Closed,Automated alert sequence #9785 detected on server cluster C.,admin,2025-10-18 17:43:37
+2025-01-08,SQL Injection,Critical,Closed,Automated alert sequence #2935 detected on server cluster B.,jsmith,2025-01-08 17:43:37
+2025-01-11,DDoS,Low,Closed,Automated alert sequence #2726 detected on server cluster A.,bdoe,2025-01-11 17:43:37
+2025-04-29,DDoS,Low,Resolved,Automated alert sequence #8953 detected on server cluster B.,jsmith,2025-04-29 17:43:37
+2025-11-06,Malware,Critical,Resolved,Automated alert sequence #4901 detected on server cluster A.,bdoe,2025-11-06 17:43:37
+2025-02-25,Malware,Medium,Closed,Automated alert sequence #9004 detected on server cluster C.,alice_k,2025-02-25 17:43:37
+2025-05-12,Phishing,High,Investigating,Automated alert sequence #4340 detected on server cluster C.,jsmith,2025-05-12 17:43:37
+2025-10-18,SQL Injection,Critical,Investigating,Automated alert sequence #5778 detected on server cluster B.,admin,2025-10-18 17:43:37
+2025-08-06,Malware,Low,Resolved,Automated alert sequence #3600 detected on server cluster B.,bdoe,2025-08-06 17:43:37
+2025-07-28,Malware,Critical,Investigating,Automated alert sequence #9462 detected on server cluster B.,admin,2025-07-28 17:43:37
+2025-10-01,Malware,Low,Resolved,Automated alert sequence #6410 detected on server cluster A.,jsmith,2025-10-01 17:43:37
+2025-07-31,Ransomware,Medium,Closed,Automated alert sequence #1608 detected on server cluster C.,rohit_r,2025-07-31 17:43:37
+2025-02-22,Phishing,Medium,Resolved,Automated alert sequence #3925 detected on server cluster A.,jsmith,2025-02-22 17:43:37
+2025-03-29,Intrusion,Medium,Closed,Automated alert sequence #9415 detected on server cluster B.,admin,2025-03-29 17:43:37
+2025-01-30,Intrusion,Medium,Closed,Automated alert sequence #8296 detected on server cluster A.,jsmith,2025-01-30 17:43:37
+2025-05-31,Malware,Low,Closed,Automated alert sequence #9066 detected on server cluster A.,bdoe,2025-05-31 17:43:37
+2024-12-20,DDoS,Critical,Closed,Automated alert sequence #5627 detected on server cluster B.,system_monitor,2024-12-20 17:43:37
+2025-10-25,Malware,Critical,Resolved,Automated alert sequence #6248 detected on server cluster B.,jsmith,2025-10-25 17:43:37
+2025-11-03,Intrusion,Critical,Closed,Automated alert sequence #6853 detected on server cluster C.,alice_k,2025-11-03 17:43:37
+2025-04-03,Intrusion,Critical,Closed,Automated alert sequence #4095 detected on server cluster C.,rohit_r,2025-04-03 17:43:37
+2024-12-21,DDoS,Critical,Open,Automated alert sequence #4054 detected on server cluster C.,rohit_r,2024-12-21 17:43:37
+2024-12-06,Phishing,Medium,Open,Automated alert sequence #3503 detected on server cluster A.,rohit_r,2024-12-06 17:43:37
+2025-06-07,Phishing,Medium,Closed,Automated alert sequence #5838 detected on server cluster A.,system_monitor,2025-06-07 17:43:37
+2025-04-21,Intrusion,Critical,Investigating,Automated alert sequence #9576 detected on server cluster C.,system_monitor,2025-04-21 17:43:37
+2025-04-30,Ransomware,Low,Resolved,Automated alert sequence #1485 detected on server cluster C.,system_monitor,2025-04-30 17:43:37
+2025-03-20,Intrusion,High,Closed,Automated alert sequence #1530 detected on server cluster B.,admin,2025-03-20 17:43:37
+2025-09-24,Intrusion,High,Open,Automated alert sequence #3528 detected on server cluster B.,rohit_r,2025-09-24 17:43:37
+2025-06-26,Malware,Medium,Closed,Automated alert sequence #8961 detected on server cluster C.,bdoe,2025-06-26 17:43:37
+2025-05-25,Phishing,Critical,Closed,Automated alert sequence #7427 detected on server cluster C.,system_monitor,2025-05-25 17:43:37
+2025-08-28,Malware,Medium,Investigating,Automated alert sequence #7512 detected on server cluster B.,system_monitor,2025-08-28 17:43:37
+2025-07-31,Intrusion,Low,Investigating,Automated alert sequence #6213 detected on server cluster A.,bdoe,2025-07-31 17:43:37
+2025-03-21,Ransomware,Medium,Investigating,Automated alert sequence #7086 detected on server cluster B.,rohit_r,2025-03-21 17:43:37
+2025-02-07,SQL Injection,Critical,Open,Automated alert sequence #6362 detected on server cluster C.,admin,2025-02-07 17:43:37
+2025-08-26,Phishing,Medium,Resolved,Automated alert sequence #1373 detected on server cluster A.,alice_k,2025-08-26 17:43:37
+2025-10-26,Intrusion,High,Resolved,Automated alert sequence #1758 detected on server cluster B.,system_monitor,2025-10-26 17:43:37
+2025-05-24,SQL Injection,Low,Open,Automated alert sequence #7943 detected on server cluster B.,rohit_r,2025-05-24 17:43:37
+2025-04-12,Ransomware,Medium,Open,Automated alert sequence #5025 detected on server cluster A.,alice_k,2025-04-12 17:43:37
+2025-02-05,Phishing,High,Investigating,Automated alert sequence #4067 detected on server cluster B.,alice_k,2025-02-05 17:43:37
+2025-03-28,SQL Injection,Low,Closed,Automated alert sequence #4728 detected on server cluster C.,rohit_r,2025-03-28 17:43:37
+2025-01-06,Intrusion,Low,Investigating,Automated alert sequence #4007 detected on server cluster B.,jsmith,2025-01-06 17:43:37
+2025-03-29,Phishing,Low,Resolved,Automated alert sequence #7873 detected on server cluster B.,jsmith,2025-03-29 17:43:37
+2025-10-15,Phishing,Critical,Open,Automated alert sequence #3355 detected on server cluster C.,rohit_r,2025-10-15 17:43:37
+2025-05-17,Malware,Critical,Closed,Automated alert sequence #6022 detected on server cluster C.,rohit_r,2025-05-17 17:43:37
+2025-03-17,DDoS,Medium,Investigating,Automated alert sequence #8862 detected on server cluster C.,system_monitor,2025-03-17 17:43:37
+2025-11-16,SQL Injection,Critical,Resolved,Automated alert sequence #3178 detected on server cluster C.,admin,2025-11-16 17:43:37
+2025-10-29,Ransomware,High,Closed,Automated alert sequence #8745 detected on server cluster C.,admin,2025-10-29 17:43:37
+2025-06-17,Malware,Low,Closed,Automated alert sequence #4531 detected on server cluster B.,rohit_r,2025-06-17 17:43:37
+2025-11-04,DDoS,High,Open,Automated alert sequence #4314 detected on server cluster A.,bdoe,2025-11-04 17:43:37
+2025-10-01,DDoS,Medium,Investigating,Automated alert sequence #9808 detected on server cluster B.,bdoe,2025-10-01 17:43:37
+2025-02-25,DDoS,Medium,Resolved,Automated alert sequence #1388 detected on server cluster B.,bdoe,2025-02-25 17:43:37
+2025-05-14,SQL Injection,Low,Resolved,Automated alert sequence #3239 detected on server cluster B.,rohit_r,2025-05-14 17:43:37
+2025-05-08,Phishing,Medium,Investigating,Automated alert sequence #8319 detected on server cluster A.,system_monitor,2025-05-08 17:43:37
+2025-08-31,Ransomware,High,Open,Automated alert sequence #7441 detected on server cluster B.,alice_k,2025-08-31 17:43:37
+2025-03-21,DDoS,High,Closed,Automated alert sequence #7747 detected on server cluster A.,admin,2025-03-21 17:43:37
+2025-11-07,SQL Injection,Medium,Closed,Automated alert sequence #4948 detected on server cluster B.,bdoe,2025-11-07 17:43:37
+2025-04-14,Ransomware,High,Open,Automated alert sequence #2807 detected on server cluster C.,bdoe,2025-04-14 17:43:37
+2025-08-23,Phishing,Critical,Investigating,Automated alert sequence #7298 detected on server cluster B.,alice_k,2025-08-23 17:43:37
+2025-03-21,Phishing,Low,Closed,Automated alert sequence #9280 detected on server cluster C.,system_monitor,2025-03-21 17:43:37
+2024-12-31,Phishing,High,Closed,Automated alert sequence #3308 detected on server cluster B.,bdoe,2024-12-31 17:43:37
+2025-10-23,Malware,High,Resolved,Automated alert sequence #4954 detected on server cluster C.,rohit_r,2025-10-23 17:43:37
+2025-09-06,SQL Injection,Medium,Resolved,Automated alert sequence #3545 detected on server cluster C.,admin,2025-09-06 17:43:37
+2025-11-29,SQL Injection,Critical,Open,Automated alert sequence #7274 detected on server cluster B.,admin,2025-11-29 17:43:37
+2025-08-13,Ransomware,Low,Investigating,Automated alert sequence #3184 detected on server cluster A.,system_monitor,2025-08-13 17:43:37
+2025-03-28,Intrusion,Critical,Closed,Automated alert sequence #4484 detected on server cluster B.,system_monitor,2025-03-28 17:43:37
+2025-08-21,Ransomware,High,Resolved,Automated alert sequence #8567 detected on server cluster B.,admin,2025-08-21 17:43:37
+2025-11-27,Malware,Critical,Closed,Automated alert sequence #4473 detected on server cluster A.,bdoe,2025-11-27 17:43:37
+2025-06-29,DDoS,Medium,Investigating,Automated alert sequence #9998 detected on server cluster A.,bdoe,2025-06-29 17:43:37
+2025-06-11,Ransomware,Critical,Resolved,Automated alert sequence #1456 detected on server cluster C.,system_monitor,2025-06-11 17:43:37
+2025-09-16,DDoS,Low,Closed,Automated alert sequence #1925 detected on server cluster A.,alice_k,2025-09-16 17:43:37
+2025-08-16,SQL Injection,Low,Resolved,Automated alert sequence #4428 detected on server cluster A.,rohit_r,2025-08-16 17:43:37
+2024-12-16,DDoS,Critical,Closed,Automated alert sequence #2813 detected on server cluster C.,alice_k,2024-12-16 17:43:37
+2025-03-26,Ransomware,Critical,Closed,Automated alert sequence #4602 detected on server cluster A.,admin,2025-03-26 17:43:37
+2025-11-10,SQL Injection,Critical,Resolved,Automated alert sequence #2389 detected on server cluster C.,rohit_r,2025-11-10 17:43:37
+2025-07-31,DDoS,Critical,Open,Automated alert sequence #2264 detected on server cluster A.,rohit_r,2025-07-31 17:43:37
+2025-03-05,SQL Injection,High,Resolved,Automated alert sequence #6757 detected on server cluster B.,system_monitor,2025-03-05 17:43:37
+2024-12-26,DDoS,Critical,Investigating,Automated alert sequence #2714 detected on server cluster C.,bdoe,2024-12-26 17:43:37
+2025-07-27,Ransomware,Medium,Closed,Automated alert sequence #8366 detected on server cluster B.,system_monitor,2025-07-27 17:43:37
+2025-10-10,DDoS,Critical,Investigating,Automated alert sequence #7480 detected on server cluster C.,alice_k,2025-10-10 17:43:37
+2025-08-25,Phishing,Medium,Closed,Automated alert sequence #3877 detected on server cluster B.,bdoe,2025-08-25 17:43:37
+2025-01-02,Ransomware,High,Closed,Automated alert sequence #7048 detected on server cluster B.,rohit_r,2025-01-02 17:43:37
+2024-12-31,DDoS,High,Open,Automated alert sequence #2016 detected on server cluster C.,admin,2024-12-31 17:43:37
+2025-09-30,Ransomware,Medium,Closed,Automated alert sequence #4248 detected on server cluster C.,system_monitor,2025-09-30 17:43:37
+2025-08-02,Intrusion,High,Closed,Automated alert sequence #3675 detected on server cluster B.,rohit_r,2025-08-02 17:43:37
+2025-07-30,Phishing,High,Resolved,Automated alert sequence #9036 detected on server cluster C.,jsmith,2025-07-30 17:43:37
+2025-06-23,Malware,High,Open,Automated alert sequence #5922 detected on server cluster C.,bdoe,2025-06-23 17:43:37
+2025-08-17,Phishing,Low,Closed,Automated alert sequence #7146 detected on server cluster C.,admin,2025-08-17 17:43:37
+2025-04-08,DDoS,High,Investigating,Automated alert sequence #5211 detected on server cluster A.,alice_k,2025-04-08 17:43:37
+2025-10-30,SQL Injection,Low,Investigating,Automated alert sequence #8764 detected on server cluster B.,rohit_r,2025-10-30 17:43:37
+2025-10-24,Malware,Medium,Closed,Automated alert sequence #8030 detected on server cluster C.,rohit_r,2025-10-24 17:43:37
+2025-02-19,DDoS,Critical,Open,Automated alert sequence #5381 detected on server cluster C.,bdoe,2025-02-19 17:43:37
+2025-07-07,Ransomware,High,Investigating,Automated alert sequence #2321 detected on server cluster C.,rohit_r,2025-07-07 17:43:37
+2025-03-29,DDoS,Critical,Closed,Automated alert sequence #4749 detected on server cluster B.,bdoe,2025-03-29 17:43:37
+2024-12-14,Malware,Medium,Investigating,Automated alert sequence #3503 detected on server cluster A.,system_monitor,2024-12-14 17:43:37
+2025-11-26,Malware,Critical,Closed,Automated alert sequence #5247 detected on server cluster C.,rohit_r,2025-11-26 17:43:37
+2025-08-03,Ransomware,High,Resolved,Automated alert sequence #2362 detected on server cluster B.,admin,2025-08-03 17:43:37
+2025-11-05,SQL Injection,Medium,Open,Automated alert sequence #1442 detected on server cluster B.,bdoe,2025-11-05 17:43:37
+2025-03-16,Phishing,Critical,Closed,Automated alert sequence #4756 detected on server cluster C.,alice_k,2025-03-16 17:43:37
+2025-11-03,Ransomware,Low,Investigating,Automated alert sequence #6657 detected on server cluster A.,rohit_r,2025-11-03 17:43:37
+2025-06-04,Malware,High,Closed,Automated alert sequence #4790 detected on server cluster B.,alice_k,2025-06-04 17:43:37
+2025-01-16,DDoS,High,Open,Automated alert sequence #4068 detected on server cluster B.,bdoe,2025-01-16 17:43:37
+2025-06-18,Intrusion,Medium,Resolved,Automated alert sequence #4306 detected on server cluster A.,jsmith,2025-06-18 17:43:37
+2025-11-05,Phishing,High,Open,Automated alert sequence #5835 detected on server cluster A.,rohit_r,2025-11-05 17:43:37
+2025-05-05,DDoS,Critical,Closed,Automated alert sequence #4993 detected on server cluster A.,alice_k,2025-05-05 17:43:37
+2025-04-28,Phishing,Low,Open,Automated alert sequence #5833 detected on server cluster C.,alice_k,2025-04-28 17:43:37
+2025-11-10,SQL Injection,Low,Resolved,Automated alert sequence #7687 detected on server cluster A.,system_monitor,2025-11-10 17:43:37
+2025-06-06,Ransomware,Low,Closed,Automated alert sequence #6339 detected on server cluster A.,alice_k,2025-06-06 17:43:37
+2025-10-13,Ransomware,Medium,Open,Automated alert sequence #1639 detected on server cluster C.,jsmith,2025-10-13 17:43:37
+2025-02-26,Phishing,Low,Investigating,Automated alert sequence #5757 detected on server cluster C.,alice_k,2025-02-26 17:43:37
+2025-05-31,Malware,Critical,Open,Automated alert sequence #1490 detected on server cluster C.,admin,2025-05-31 17:43:37
+2025-02-15,Malware,Low,Closed,Automated alert sequence #1862 detected on server cluster C.,system_monitor,2025-02-15 17:43:37
+2025-02-12,Intrusion,Critical,Investigating,Automated alert sequence #3607 detected on server cluster B.,system_monitor,2025-02-12 17:43:37
+2025-01-09,Ransomware,Medium,Closed,Automated alert sequence #4994 detected on server cluster C.,jsmith,2025-01-09 17:43:37
+2025-04-23,Intrusion,Medium,Resolved,Automated alert sequence #8204 detected on server cluster B.,alice_k,2025-04-23 17:43:37
+2025-06-28,DDoS,Medium,Resolved,Automated alert sequence #7969 detected on server cluster B.,bdoe,2025-06-28 17:43:37
+2025-02-10,Malware,Critical,Closed,Automated alert sequence #3540 detected on server cluster A.,jsmith,2025-02-10 17:43:37
+2025-01-20,SQL Injection,Critical,Closed,Automated alert sequence #3783 detected on server cluster A.,jsmith,2025-01-20 17:43:37
+2025-02-26,SQL Injection,Medium,Closed,Automated alert sequence #5394 detected on server cluster B.,system_monitor,2025-02-26 17:43:37
+2025-09-13,Phishing,Critical,Resolved,Automated alert sequence #2517 detected on server cluster B.,jsmith,2025-09-13 17:43:37
+2024-12-30,Intrusion,Medium,Resolved,Automated alert sequence #3323 detected on server cluster B.,alice_k,2024-12-30 17:43:37
+2025-09-15,Malware,Medium,Open,Automated alert sequence #8125 detected on server cluster A.,admin,2025-09-15 17:43:37
+2025-05-28,DDoS,Medium,Closed,Automated alert sequence #3257 detected on server cluster A.,alice_k,2025-05-28 17:43:37
+2025-01-07,Intrusion,Critical,Open,Automated alert sequence #2011 detected on server cluster B.,jsmith,2025-01-07 17:43:37
+2024-12-17,DDoS,Critical,Resolved,Automated alert sequence #9827 detected on server cluster A.,system_monitor,2024-12-17 17:43:37
+2025-11-23,SQL Injection,Low,Closed,Automated alert sequence #4737 detected on server cluster C.,rohit_r,2025-11-23 17:43:37
+2025-03-24,DDoS,Critical,Resolved,Automated alert sequence #6733 detected on server cluster B.,admin,2025-03-24 17:43:37
+2025-11-23,Intrusion,Medium,Resolved,Automated alert sequence #5302 detected on server cluster B.,admin,2025-11-23 17:43:37
+2025-03-12,Malware,High,Investigating,Automated alert sequence #7033 detected on server cluster B.,bdoe,2025-03-12 17:43:37
+2025-12-02,Phishing,High,Resolved,Automated alert sequence #4892 detected on server cluster C.,jsmith,2025-12-02 17:43:37
+2025-09-14,Intrusion,High,Resolved,Automated alert sequence #3655 detected on server cluster A.,rohit_r,2025-09-14 17:43:37
+2025-10-04,DDoS,Low,Open,Automated alert sequence #9877 detected on server cluster A.,system_monitor,2025-10-04 17:43:37
+2025-07-07,SQL Injection,Medium,Open,Automated alert sequence #4198 detected on server cluster B.,admin,2025-07-07 17:43:37
+2025-04-12,Malware,High,Resolved,Automated alert sequence #9268 detected on server cluster C.,jsmith,2025-04-12 17:43:37
+2025-10-10,DDoS,Low,Closed,Automated alert sequence #1509 detected on server cluster A.,alice_k,2025-10-10 17:43:37
+2025-02-07,Intrusion,High,Resolved,Automated alert sequence #6488 detected on server cluster C.,system_monitor,2025-02-07 17:43:37
+2025-02-26,DDoS,Low,Resolved,Automated alert sequence #6802 detected on server cluster B.,rohit_r,2025-02-26 17:43:37
+2024-12-05,Intrusion,Critical,Resolved,Automated alert sequence #7635 detected on server cluster C.,admin,2024-12-05 17:43:37
+2025-02-28,SQL Injection,Critical,Resolved,Automated alert sequence #2883 detected on server cluster A.,admin,2025-02-28 17:43:37
+2025-02-03,SQL Injection,Critical,Closed,Automated alert sequence #7507 detected on server cluster C.,system_monitor,2025-02-03 17:43:37
+2025-03-08,DDoS,Low,Investigating,Automated alert sequence #1303 detected on server cluster C.,rohit_r,2025-03-08 17:43:37
+2025-05-08,Intrusion,Low,Investigating,Automated alert sequence #1944 detected on server cluster B.,admin,2025-05-08 17:43:37
+2025-02-08,Ransomware,Critical,Investigating,Automated alert sequence #7108 detected on server cluster C.,jsmith,2025-02-08 17:43:37
+2024-12-14,Phishing,Medium,Open,Automated alert sequence #5392 detected on server cluster B.,rohit_r,2024-12-14 17:43:37
+2025-03-11,DDoS,Low,Closed,Automated alert sequence #3642 detected on server cluster A.,system_monitor,2025-03-11 17:43:37
+2025-11-25,Malware,High,Investigating,Automated alert sequence #3038 detected on server cluster C.,system_monitor,2025-11-25 17:43:37
+2025-08-02,Phishing,High,Closed,Automated alert sequence #2822 detected on server cluster A.,rohit_r,2025-08-02 17:43:37
+2025-01-29,SQL Injection,Low,Closed,Automated alert sequence #7149 detected on server cluster C.,alice_k,2025-01-29 17:43:37
+2025-06-16,Phishing,Low,Open,Automated alert sequence #1883 detected on server cluster C.,rohit_r,2025-06-16 17:43:37
+2025-02-27,Phishing,High,Resolved,Automated alert sequence #2415 detected on server cluster A.,bdoe,2025-02-27 17:43:37
+2025-11-22,DDoS,Critical,Investigating,Automated alert sequence #1425 detected on server cluster B.,alice_k,2025-11-22 17:43:37
+2025-08-05,Malware,Medium,Investigating,Automated alert sequence #3464 detected on server cluster A.,rohit_r,2025-08-05 17:43:37
+2025-03-25,Intrusion,Critical,Resolved,Automated alert sequence #4475 detected on server cluster C.,alice_k,2025-03-25 17:43:37
+2025-01-20,Intrusion,High,Investigating,Automated alert sequence #6365 detected on server cluster B.,alice_k,2025-01-20 17:43:37
+2025-02-17,Malware,Critical,Investigating,Automated alert sequence #3870 detected on server cluster A.,system_monitor,2025-02-17 17:43:37
+2025-02-22,SQL Injection,Critical,Resolved,Automated alert sequence #5428 detected on server cluster C.,jsmith,2025-02-22 17:43:37
+2025-01-29,Intrusion,Low,Closed,Automated alert sequence #6778 detected on server cluster B.,system_monitor,2025-01-29 17:43:37
+2025-04-04,Phishing,High,Investigating,Automated alert sequence #9283 detected on server cluster C.,rohit_r,2025-04-04 17:43:37
+2025-11-22,Ransomware,Critical,Open,Automated alert sequence #3887 detected on server cluster A.,jsmith,2025-11-22 17:43:37
+2025-04-16,Malware,Medium,Open,Automated alert sequence #2681 detected on server cluster A.,jsmith,2025-04-16 17:43:37
+2025-10-25,Ransomware,High,Resolved,Automated alert sequence #7803 detected on server cluster B.,jsmith,2025-10-25 17:43:37
+2025-05-20,Phishing,Critical,Resolved,Automated alert sequence #6733 detected on server cluster B.,jsmith,2025-05-20 17:43:37
+2025-03-25,SQL Injection,Low,Resolved,Automated alert sequence #1125 detected on server cluster C.,bdoe,2025-03-25 17:43:37
+2025-11-02,Ransomware,High,Resolved,Automated alert sequence #3508 detected on server cluster B.,alice_k,2025-11-02 17:43:37
+2024-12-11,Phishing,Medium,Investigating,Automated alert sequence #1405 detected on server cluster B.,admin,2024-12-11 17:43:37
+2025-01-10,Malware,Medium,Resolved,Automated alert sequence #7880 detected on server cluster A.,jsmith,2025-01-10 17:43:37
+2025-02-18,DDoS,High,Open,Automated alert sequence #7992 detected on server cluster B.,system_monitor,2025-02-18 17:43:37
+2025-02-11,Intrusion,Critical,Open,Automated alert sequence #2312 detected on server cluster A.,bdoe,2025-02-11 17:43:37
+2025-06-14,SQL Injection,Critical,Open,Automated alert sequence #4645 detected on server cluster C.,admin,2025-06-14 17:43:37
+2025-07-18,Malware,Low,Open,Automated alert sequence #7913 detected on server cluster B.,system_monitor,2025-07-18 17:43:37
+2025-07-14,Ransomware,High,Investigating,Automated alert sequence #7718 detected on server cluster C.,alice_k,2025-07-14 17:43:37
+2025-02-15,Malware,Medium,Resolved,Automated alert sequence #5677 detected on server cluster C.,rohit_r,2025-02-15 17:43:37
+2025-05-11,DDoS,High,Investigating,Automated alert sequence #1659 detected on server cluster A.,bdoe,2025-05-11 17:43:37
+2025-01-17,Intrusion,Low,Closed,Automated alert sequence #8266 detected on server cluster B.,rohit_r,2025-01-17 17:43:37
+2025-05-31,DDoS,Medium,Closed,Automated alert sequence #3794 detected on server cluster B.,jsmith,2025-05-31 17:43:37
+2025-07-24,Ransomware,Low,Resolved,Automated alert sequence #1962 detected on server cluster A.,jsmith,2025-07-24 17:43:37
+2025-11-08,DDoS,Critical,Open,Automated alert sequence #9251 detected on server cluster A.,admin,2025-11-08 17:43:37
+2024-12-23,Intrusion,High,Investigating,Automated alert sequence #2978 detected on server cluster B.,admin,2024-12-23 17:43:37
+2025-09-20,DDoS,Medium,Closed,Automated alert sequence #6017 detected on server cluster C.,rohit_r,2025-09-20 17:43:37
+2024-12-12,Intrusion,Medium,Open,Automated alert sequence #4419 detected on server cluster C.,jsmith,2024-12-12 17:43:37
+2025-07-01,Phishing,Critical,Investigating,Automated alert sequence #5405 detected on server cluster B.,rohit_r,2025-07-01 17:43:37
+2025-07-02,SQL Injection,Low,Resolved,Automated alert sequence #7924 detected on server cluster B.,jsmith,2025-07-02 17:43:37
+2025-11-14,DDoS,Medium,Resolved,Automated alert sequence #1655 detected on server cluster C.,system_monitor,2025-11-14 17:43:37
+2025-07-03,Intrusion,Medium,Investigating,Automated alert sequence #8083 detected on server cluster B.,jsmith,2025-07-03 17:43:37
+2025-12-03,Ransomware,Critical,Open,Automated alert sequence #1603 detected on server cluster A.,system_monitor,2025-12-03 17:43:37
+2025-02-09,Intrusion,High,Investigating,Automated alert sequence #2617 detected on server cluster B.,rohit_r,2025-02-09 17:43:37
+2025-08-04,SQL Injection,Critical,Closed,Automated alert sequence #7405 detected on server cluster C.,rohit_r,2025-08-04 17:43:37
+2024-12-25,Intrusion,Medium,Investigating,Automated alert sequence #1616 detected on server cluster B.,jsmith,2024-12-25 17:43:37
+2025-05-15,Intrusion,High,Open,Automated alert sequence #7810 detected on server cluster B.,jsmith,2025-05-15 17:43:37
+2024-12-05,Ransomware,Low,Closed,Automated alert sequence #2083 detected on server cluster A.,alice_k,2024-12-05 17:43:37
+2025-11-10,DDoS,Critical,Closed,Automated alert sequence #1089 detected on server cluster C.,alice_k,2025-11-10 17:43:37
+2025-03-28,Intrusion,Low,Closed,Automated alert sequence #6245 detected on server cluster A.,system_monitor,2025-03-28 17:43:37
+2025-03-15,Intrusion,High,Resolved,Automated alert sequence #7012 detected on server cluster B.,rohit_r,2025-03-15 17:43:37
+2025-11-26,Phishing,Critical,Closed,Automated alert sequence #3576 detected on server cluster A.,rohit_r,2025-11-26 17:43:37
+2025-05-02,Intrusion,Low,Resolved,Automated alert sequence #5749 detected on server cluster B.,admin,2025-05-02 17:43:37
+2024-12-26,Phishing,High,Open,Automated alert sequence #3090 detected on server cluster C.,rohit_r,2024-12-26 17:43:37
+2025-09-13,Phishing,Medium,Closed,Automated alert sequence #7803 detected on server cluster C.,alice_k,2025-09-13 17:43:37
+2025-04-14,Intrusion,Medium,Closed,Automated alert sequence #5677 detected on server cluster A.,rohit_r,2025-04-14 17:43:37
+2025-07-05,Malware,Low,Open,Automated alert sequence #5850 detected on server cluster C.,bdoe,2025-07-05 17:43:37
+2025-07-03,SQL Injection,Critical,Investigating,Automated alert sequence #6551 detected on server cluster A.,system_monitor,2025-07-03 17:43:37
+2025-06-19,DDoS,Critical,Investigating,Automated alert sequence #6074 detected on server cluster C.,system_monitor,2025-06-19 17:43:37
+2025-11-09,Intrusion,Critical,Resolved,Automated alert sequence #8409 detected on server cluster C.,jsmith,2025-11-09 17:43:37
+2025-11-11,Phishing,Medium,Investigating,Automated alert sequence #6703 detected on server cluster A.,bdoe,2025-11-11 17:43:37
+2025-02-16,Intrusion,Medium,Investigating,Automated alert sequence #6068 detected on server cluster B.,system_monitor,2025-02-16 17:43:37
+2024-12-04,SQL Injection,Low,Resolved,Automated alert sequence #3018 detected on server cluster C.,admin,2024-12-04 17:43:37
+2025-07-11,Malware,Critical,Closed,Automated alert sequence #1685 detected on server cluster A.,alice_k,2025-07-11 17:43:37
+2025-07-28,Phishing,Medium,Resolved,Automated alert sequence #7448 detected on server cluster C.,system_monitor,2025-07-28 17:43:37
+2025-09-07,Phishing,Low,Resolved,Automated alert sequence #6527 detected on server cluster C.,alice_k,2025-09-07 17:43:37
+2025-07-05,SQL Injection,Medium,Open,Automated alert sequence #7248 detected on server cluster C.,bdoe,2025-07-05 17:43:37
+2025-02-02,SQL Injection,Critical,Resolved,Automated alert sequence #9208 detected on server cluster A.,alice_k,2025-02-02 17:43:37
+2025-03-11,Intrusion,Critical,Open,Automated alert sequence #4800 detected on server cluster C.,jsmith,2025-03-11 17:43:37
+2025-06-13,Intrusion,Medium,Resolved,Automated alert sequence #5867 detected on server cluster B.,alice_k,2025-06-13 17:43:37
+2025-06-15,DDoS,Low,Resolved,Automated alert sequence #9233 detected on server cluster C.,alice_k,2025-06-15 17:43:37
+2025-09-26,DDoS,High,Open,Automated alert sequence #2050 detected on server cluster C.,rohit_r,2025-09-26 17:43:37
+2025-03-11,Malware,Medium,Investigating,Automated alert sequence #5982 detected on server cluster A.,alice_k,2025-03-11 17:43:37
+2025-01-10,Intrusion,High,Investigating,Automated alert sequence #9382 detected on server cluster C.,jsmith,2025-01-10 17:43:37
+2025-02-08,Intrusion,High,Closed,Automated alert sequence #1981 detected on server cluster A.,bdoe,2025-02-08 17:43:37
+2025-11-28,Phishing,High,Investigating,Automated alert sequence #5716 detected on server cluster B.,jsmith,2025-11-28 17:43:37
+2025-10-17,Intrusion,Medium,Closed,Automated alert sequence #6544 detected on server cluster A.,bdoe,2025-10-17 17:43:37
+2025-06-23,DDoS,Low,Resolved,Automated alert sequence #6690 detected on server cluster B.,jsmith,2025-06-23 17:43:37
+2025-11-30,DDoS,Low,Investigating,Automated alert sequence #8923 detected on server cluster A.,bdoe,2025-11-30 17:43:37
+2025-07-16,Intrusion,High,Resolved,Automated alert sequence #9508 detected on server cluster B.,system_monitor,2025-07-16 17:43:37
+2025-08-28,Intrusion,Critical,Resolved,Automated alert sequence #8110 detected on server cluster C.,admin,2025-08-28 17:43:37
+2025-12-01,DDoS,Medium,Closed,Automated alert sequence #3298 detected on server cluster B.,jsmith,2025-12-01 17:43:37
+2025-06-15,DDoS,Medium,Open,Automated alert sequence #1882 detected on server cluster C.,admin,2025-06-15 17:43:37
+2025-10-18,Phishing,Low,Resolved,Automated alert sequence #4391 detected on server cluster A.,rohit_r,2025-10-18 17:43:37
+2025-09-12,Ransomware,Medium,Closed,Automated alert sequence #6670 detected on server cluster A.,admin,2025-09-12 17:43:37
+2025-08-03,Intrusion,Critical,Resolved,Automated alert sequence #7373 detected on server cluster B.,jsmith,2025-08-03 17:43:37
+2024-12-28,Ransomware,Low,Investigating,Automated alert sequence #2591 detected on server cluster C.,bdoe,2024-12-28 17:43:37
+2025-10-23,SQL Injection,High,Closed,Automated alert sequence #6325 detected on server cluster A.,rohit_r,2025-10-23 17:43:37
+2025-01-08,Intrusion,Medium,Investigating,Automated alert sequence #6746 detected on server cluster C.,admin,2025-01-08 17:43:37
+2025-09-19,Malware,Critical,Open,Automated alert sequence #3588 detected on server cluster C.,alice_k,2025-09-19 17:43:37
+2025-02-01,Malware,Critical,Closed,Automated alert sequence #9792 detected on server cluster A.,jsmith,2025-02-01 17:43:37
+2025-05-03,SQL Injection,Low,Resolved,Automated alert sequence #6289 detected on server cluster C.,admin,2025-05-03 17:43:37
+2025-08-25,DDoS,Medium,Open,Automated alert sequence #2458 detected on server cluster B.,alice_k,2025-08-25 17:43:37
+2025-05-10,Intrusion,High,Resolved,Automated alert sequence #9509 detected on server cluster C.,rohit_r,2025-05-10 17:43:37
+2025-08-19,Phishing,Medium,Investigating,Automated alert sequence #4523 detected on server cluster B.,rohit_r,2025-08-19 17:43:37
+2025-04-17,Ransomware,Critical,Closed,Automated alert sequence #3911 detected on server cluster A.,rohit_r,2025-04-17 17:43:37
+2024-12-21,Phishing,Low,Open,Automated alert sequence #9855 detected on server cluster B.,rohit_r,2024-12-21 17:43:37
+2025-04-30,SQL Injection,Low,Investigating,Automated alert sequence #5271 detected on server cluster B.,system_monitor,2025-04-30 17:43:37
+2025-09-19,Ransomware,Critical,Resolved,Automated alert sequence #6300 detected on server cluster B.,bdoe,2025-09-19 17:43:37
+2025-04-15,Ransomware,High,Resolved,Automated alert sequence #1477 detected on server cluster A.,bdoe,2025-04-15 17:43:37
+2025-05-06,SQL Injection,Critical,Resolved,Automated alert sequence #8247 detected on server cluster A.,alice_k,2025-05-06 17:43:37
+2025-10-08,Phishing,Critical,Resolved,Automated alert sequence #6961 detected on server cluster C.,alice_k,2025-10-08 17:43:37
+2025-08-06,Ransomware,High,Investigating,Automated alert sequence #5956 detected on server cluster B.,system_monitor,2025-08-06 17:43:37
+2025-11-09,DDoS,Medium,Resolved,Automated alert sequence #2283 detected on server cluster B.,alice_k,2025-11-09 17:43:37
+2025-01-22,DDoS,Low,Investigating,Automated alert sequence #3340 detected on server cluster B.,bdoe,2025-01-22 17:43:37
+2025-01-22,DDoS,Medium,Closed,Automated alert sequence #6230 detected on server cluster A.,system_monitor,2025-01-22 17:43:37
+2025-05-05,Phishing,Critical,Resolved,Automated alert sequence #2544 detected on server cluster C.,rohit_r,2025-05-05 17:43:37
+2025-07-24,SQL Injection,High,Resolved,Automated alert sequence #1432 detected on server cluster A.,rohit_r,2025-07-24 17:43:37
+2025-06-28,Ransomware,Medium,Open,Automated alert sequence #3410 detected on server cluster B.,jsmith,2025-06-28 17:43:37
+2025-05-09,Phishing,Critical,Resolved,Automated alert sequence #9403 detected on server cluster B.,system_monitor,2025-05-09 17:43:37
+2025-09-15,Intrusion,Low,Closed,Automated alert sequence #4709 detected on server cluster A.,system_monitor,2025-09-15 17:43:37
+2025-09-28,Malware,Low,Closed,Automated alert sequence #8324 detected on server cluster A.,system_monitor,2025-09-28 17:43:37
+2025-06-26,SQL Injection,Low,Investigating,Automated alert sequence #7770 detected on server cluster B.,alice_k,2025-06-26 17:43:37
+2025-06-16,SQL Injection,Critical,Resolved,Automated alert sequence #8665 detected on server cluster A.,bdoe,2025-06-16 17:43:37
+2025-07-29,SQL Injection,Critical,Closed,Automated alert sequence #9819 detected on server cluster B.,system_monitor,2025-07-29 17:43:37
+2025-11-13,SQL Injection,Medium,Investigating,Automated alert sequence #2313 detected on server cluster C.,admin,2025-11-13 17:43:37
+2025-10-04,Ransomware,High,Closed,Automated alert sequence #1589 detected on server cluster C.,system_monitor,2025-10-04 17:43:37
+2025-10-13,Malware,Low,Investigating,Automated alert sequence #6087 detected on server cluster A.,bdoe,2025-10-13 17:43:37
+2025-02-11,Intrusion,Low,Open,Automated alert sequence #2729 detected on server cluster A.,admin,2025-02-11 17:43:37
+2025-08-29,Intrusion,High,Open,Automated alert sequence #8085 detected on server cluster A.,jsmith,2025-08-29 17:43:37
+2025-05-14,Intrusion,High,Closed,Automated alert sequence #1509 detected on server cluster C.,jsmith,2025-05-14 17:43:37
+2025-07-26,Phishing,Medium,Open,Automated alert sequence #3756 detected on server cluster A.,alice_k,2025-07-26 17:43:37
+2025-08-10,Phishing,Critical,Open,Automated alert sequence #4056 detected on server cluster C.,admin,2025-08-10 17:43:37
+2025-03-13,DDoS,Critical,Open,Automated alert sequence #1608 detected on server cluster C.,rohit_r,2025-03-13 17:43:37
+2025-05-04,Malware,High,Resolved,Automated alert sequence #3553 detected on server cluster B.,alice_k,2025-05-04 17:43:37
+2025-11-24,SQL Injection,High,Investigating,Automated alert sequence #4682 detected on server cluster C.,system_monitor,2025-11-24 17:43:37
+2025-06-27,Ransomware,Low,Closed,Automated alert sequence #3997 detected on server cluster A.,bdoe,2025-06-27 17:43:37
+2024-12-28,Malware,Critical,Investigating,Automated alert sequence #3818 detected on server cluster B.,admin,2024-12-28 17:43:37
+2025-07-26,Phishing,Medium,Closed,Automated alert sequence #7285 detected on server cluster A.,jsmith,2025-07-26 17:43:37
+2025-11-21,DDoS,Critical,Investigating,Automated alert sequence #4438 detected on server cluster A.,jsmith,2025-11-21 17:43:37
+2025-02-26,Malware,Medium,Investigating,Automated alert sequence #3201 detected on server cluster A.,alice_k,2025-02-26 17:43:37
+2025-05-02,Malware,High,Resolved,Automated alert sequence #8554 detected on server cluster C.,rohit_r,2025-05-02 17:43:37
+2025-08-07,Phishing,Low,Resolved,Automated alert sequence #7630 detected on server cluster B.,jsmith,2025-08-07 17:43:37
+2025-01-10,DDoS,Medium,Open,Automated alert sequence #9211 detected on server cluster B.,bdoe,2025-01-10 17:43:37
+2025-05-05,Phishing,High,Open,Automated alert sequence #8558 detected on server cluster B.,alice_k,2025-05-05 17:43:37
+2025-05-30,SQL Injection,Medium,Investigating,Automated alert sequence #4303 detected on server cluster B.,rohit_r,2025-05-30 17:43:37
+2025-05-20,DDoS,Medium,Open,Automated alert sequence #4185 detected on server cluster B.,alice_k,2025-05-20 17:43:37
+2025-04-06,Phishing,Critical,Closed,Automated alert sequence #2550 detected on server cluster C.,admin,2025-04-06 17:43:37
+2025-03-07,Intrusion,Medium,Resolved,Automated alert sequence #7078 detected on server cluster C.,bdoe,2025-03-07 17:43:37
+2025-11-19,Ransomware,Critical,Investigating,Automated alert sequence #9254 detected on server cluster A.,jsmith,2025-11-19 17:43:37
+2025-10-31,Ransomware,Medium,Resolved,Automated alert sequence #6242 detected on server cluster C.,rohit_r,2025-10-31 17:43:37
+2025-09-18,Intrusion,High,Closed,Automated alert sequence #3914 detected on server cluster B.,jsmith,2025-09-18 17:43:37
+2025-09-29,Intrusion,Medium,Resolved,Automated alert sequence #5133 detected on server cluster A.,system_monitor,2025-09-29 17:43:37
+2025-08-15,SQL Injection,Medium,Closed,Automated alert sequence #7020 detected on server cluster B.,system_monitor,2025-08-15 17:43:37
+2025-11-22,Intrusion,High,Open,Automated alert sequence #7870 detected on server cluster A.,jsmith,2025-11-22 17:43:37
+2025-05-26,Phishing,High,Resolved,Automated alert sequence #4247 detected on server cluster A.,admin,2025-05-26 17:43:37
+2025-11-24,Malware,Low,Resolved,Automated alert sequence #8773 detected on server cluster B.,alice_k,2025-11-24 17:43:37
+2025-02-25,Intrusion,High,Investigating,Automated alert sequence #3373 detected on server cluster B.,rohit_r,2025-02-25 17:43:37
+2025-10-12,SQL Injection,Medium,Open,Automated alert sequence #9763 detected on server cluster C.,rohit_r,2025-10-12 17:43:37
+2025-12-04,Malware,Critical,Closed,Automated alert sequence #9474 detected on server cluster C.,bdoe,2025-12-04 17:43:37
+2025-08-05,SQL Injection,Critical,Investigating,Automated alert sequence #4044 detected on server cluster A.,bdoe,2025-08-05 17:43:37
+2024-12-05,DDoS,Medium,Open,Automated alert sequence #1576 detected on server cluster B.,bdoe,2024-12-05 17:43:37
+2025-07-14,DDoS,Medium,Investigating,Automated alert sequence #3171 detected on server cluster C.,alice_k,2025-07-14 17:43:37
+2024-12-15,Ransomware,Low,Closed,Automated alert sequence #2800 detected on server cluster C.,admin,2024-12-15 17:43:37
+2025-04-16,Malware,High,Closed,Automated alert sequence #8278 detected on server cluster C.,bdoe,2025-04-16 17:43:37
+2025-09-11,DDoS,High,Open,Automated alert sequence #1422 detected on server cluster B.,jsmith,2025-09-11 17:43:37
+2025-01-30,SQL Injection,High,Open,Automated alert sequence #8708 detected on server cluster B.,alice_k,2025-01-30 17:43:37
+2025-09-20,Malware,Medium,Resolved,Automated alert sequence #5761 detected on server cluster A.,bdoe,2025-09-20 17:43:37
+2025-01-29,Ransomware,Low,Open,Automated alert sequence #8874 detected on server cluster C.,system_monitor,2025-01-29 17:43:37
+2025-03-21,Intrusion,Low,Investigating,Automated alert sequence #2410 detected on server cluster C.,alice_k,2025-03-21 17:43:37
+2025-01-03,Intrusion,Medium,Closed,Automated alert sequence #4160 detected on server cluster C.,admin,2025-01-03 17:43:37
+2025-08-17,DDoS,Low,Resolved,Automated alert sequence #6773 detected on server cluster C.,bdoe,2025-08-17 17:43:37
+2025-08-03,Ransomware,Low,Resolved,Automated alert sequence #3654 detected on server cluster C.,rohit_r,2025-08-03 17:43:37
+2025-02-22,Ransomware,Critical,Resolved,Automated alert sequence #4177 detected on server cluster B.,bdoe,2025-02-22 17:43:37
+2025-06-30,Malware,High,Investigating,Automated alert sequence #9482 detected on server cluster B.,admin,2025-06-30 17:43:37
+2025-05-20,DDoS,Low,Open,Automated alert sequence #1585 detected on server cluster B.,rohit_r,2025-05-20 17:43:37
+2025-07-14,Ransomware,Low,Open,Automated alert sequence #3959 detected on server cluster C.,jsmith,2025-07-14 17:43:37
+2025-01-26,SQL Injection,Low,Investigating,Automated alert sequence #5002 detected on server cluster C.,system_monitor,2025-01-26 17:43:37
+2025-10-28,DDoS,Medium,Investigating,Automated alert sequence #1846 detected on server cluster C.,jsmith,2025-10-28 17:43:37
+2025-01-07,Phishing,Low,Closed,Automated alert sequence #3283 detected on server cluster C.,rohit_r,2025-01-07 17:43:37
+2024-12-19,Ransomware,High,Open,Automated alert sequence #6312 detected on server cluster A.,jsmith,2024-12-19 17:43:37
+2025-07-03,DDoS,Medium,Open,Automated alert sequence #6716 detected on server cluster B.,alice_k,2025-07-03 17:43:37
+2025-06-11,DDoS,Low,Open,Automated alert sequence #1734 detected on server cluster C.,alice_k,2025-06-11 17:43:37
+2025-02-13,Phishing,High,Resolved,Automated alert sequence #8623 detected on server cluster B.,jsmith,2025-02-13 17:43:37
+2025-09-26,SQL Injection,High,Investigating,Automated alert sequence #8976 detected on server cluster A.,system_monitor,2025-09-26 17:43:37
+2025-09-12,Ransomware,Low,Open,Automated alert sequence #9535 detected on server cluster C.,rohit_r,2025-09-12 17:43:37
+2025-01-27,Intrusion,Medium,Investigating,Automated alert sequence #5345 detected on server cluster A.,alice_k,2025-01-27 17:43:37
+2025-11-29,DDoS,High,Closed,Automated alert sequence #9006 detected on server cluster A.,bdoe,2025-11-29 17:43:37
+2025-10-26,Ransomware,High,Open,Automated alert sequence #3887 detected on server cluster A.,alice_k,2025-10-26 17:43:37
+2025-07-09,SQL Injection,High,Closed,Automated alert sequence #6584 detected on server cluster B.,rohit_r,2025-07-09 17:43:37
+2025-10-24,Ransomware,High,Resolved,Automated alert sequence #1526 detected on server cluster C.,jsmith,2025-10-24 17:43:37
+2025-07-12,SQL Injection,Medium,Closed,Automated alert sequence #2494 detected on server cluster B.,alice_k,2025-07-12 17:43:37
+2025-11-02,SQL Injection,Low,Resolved,Automated alert sequence #6677 detected on server cluster B.,system_monitor,2025-11-02 17:43:37
+2025-04-20,Ransomware,Medium,Investigating,Automated alert sequence #7107 detected on server cluster A.,admin,2025-04-20 17:43:37
+2025-12-04,Intrusion,Low,Investigating,Automated alert sequence #8958 detected on server cluster C.,system_monitor,2025-12-04 17:43:37
+2024-12-10,Intrusion,Medium,Closed,Automated alert sequence #2013 detected on server cluster C.,alice_k,2024-12-10 17:43:37
+2024-12-23,Intrusion,Low,Closed,Automated alert sequence #1275 detected on server cluster C.,bdoe,2024-12-23 17:43:37
+2025-04-11,Ransomware,Medium,Resolved,Automated alert sequence #4964 detected on server cluster B.,system_monitor,2025-04-11 17:43:37
+2025-06-11,Phishing,Low,Resolved,Automated alert sequence #4574 detected on server cluster C.,jsmith,2025-06-11 17:43:37
+2024-12-04,SQL Injection,Low,Open,Automated alert sequence #4618 detected on server cluster B.,rohit_r,2024-12-04 17:43:37
+2025-07-03,Malware,High,Open,Automated alert sequence #8240 detected on server cluster A.,system_monitor,2025-07-03 17:43:37
+2025-02-03,Intrusion,Medium,Resolved,Automated alert sequence #7514 detected on server cluster C.,rohit_r,2025-02-03 17:43:37
+2025-05-18,DDoS,High,Closed,Automated alert sequence #4413 detected on server cluster B.,bdoe,2025-05-18 17:43:37
+2025-07-08,Malware,Critical,Investigating,Automated alert sequence #6916 detected on server cluster C.,alice_k,2025-07-08 17:43:37
+2025-01-20,Intrusion,Critical,Open,Automated alert sequence #6955 detected on server cluster B.,admin,2025-01-20 17:43:37
+2025-09-14,Malware,Low,Closed,Automated alert sequence #9530 detected on server cluster B.,alice_k,2025-09-14 17:43:37
+2025-07-02,Intrusion,High,Investigating,Automated alert sequence #4392 detected on server cluster A.,system_monitor,2025-07-02 17:43:37
+2025-02-12,SQL Injection,Medium,Investigating,Automated alert sequence #2051 detected on server cluster A.,jsmith,2025-02-12 17:43:37
+2025-08-31,Malware,Low,Closed,Automated alert sequence #9469 detected on server cluster B.,admin,2025-08-31 17:43:37
+2025-07-06,Ransomware,Critical,Open,Automated alert sequence #5850 detected on server cluster C.,system_monitor,2025-07-06 17:43:37
+2025-07-12,Phishing,Low,Resolved,Automated alert sequence #6214 detected on server cluster A.,jsmith,2025-07-12 17:43:37
+2025-07-28,DDoS,Critical,Closed,Automated alert sequence #5945 detected on server cluster A.,alice_k,2025-07-28 17:43:37
+2025-09-03,Malware,Medium,Investigating,Automated alert sequence #8474 detected on server cluster A.,alice_k,2025-09-03 17:43:37
+2025-04-08,Phishing,Critical,Investigating,Automated alert sequence #4373 detected on server cluster C.,admin,2025-04-08 17:43:37
+2025-10-22,SQL Injection,High,Closed,Automated alert sequence #5612 detected on server cluster A.,jsmith,2025-10-22 17:43:37
+2025-02-16,Ransomware,Medium,Closed,Automated alert sequence #4436 detected on server cluster C.,bdoe,2025-02-16 17:43:37
+2025-02-21,DDoS,Low,Closed,Automated alert sequence #8632 detected on server cluster A.,rohit_r,2025-02-21 17:43:37
+2025-09-01,Intrusion,Medium,Open,Automated alert sequence #4771 detected on server cluster B.,alice_k,2025-09-01 17:43:37
+2025-01-29,DDoS,Low,Closed,Automated alert sequence #7900 detected on server cluster A.,bdoe,2025-01-29 17:43:37
+2025-07-21,Phishing,Low,Resolved,Automated alert sequence #1084 detected on server cluster B.,admin,2025-07-21 17:43:37
+2025-01-11,Ransomware,High,Closed,Automated alert sequence #3316 detected on server cluster B.,bdoe,2025-01-11 17:43:37
+2025-11-27,Ransomware,Medium,Closed,Automated alert sequence #6291 detected on server cluster C.,jsmith,2025-11-27 17:43:37
+2025-07-24,Malware,Low,Resolved,Automated alert sequence #4950 detected on server cluster A.,rohit_r,2025-07-24 17:43:37
+2025-11-10,DDoS,High,Open,Automated alert sequence #2646 detected on server cluster B.,alice_k,2025-11-10 17:43:37
+2025-05-30,Phishing,Low,Investigating,Automated alert sequence #3801 detected on server cluster C.,admin,2025-05-30 17:43:37
+2025-11-10,DDoS,Medium,Investigating,Automated alert sequence #5323 detected on server cluster A.,rohit_r,2025-11-10 17:43:37
+2025-11-01,SQL Injection,Low,Resolved,Automated alert sequence #4455 detected on server cluster B.,jsmith,2025-11-01 17:43:37
+2024-12-22,Intrusion,High,Closed,Automated alert sequence #5603 detected on server cluster C.,bdoe,2024-12-22 17:43:37
+2025-07-23,Malware,High,Open,Automated alert sequence #4456 detected on server cluster B.,bdoe,2025-07-23 17:43:37
+2025-04-15,Ransomware,High,Resolved,Automated alert sequence #5572 detected on server cluster B.,system_monitor,2025-04-15 17:43:37
+2025-01-02,Intrusion,Low,Investigating,Automated alert sequence #1191 detected on server cluster A.,rohit_r,2025-01-02 17:43:37
+2025-05-01,Ransomware,Low,Resolved,Automated alert sequence #9901 detected on server cluster A.,rohit_r,2025-05-01 17:43:37
+2025-12-02,SQL Injection,Critical,Closed,Automated alert sequence #8991 detected on server cluster C.,rohit_r,2025-12-02 17:43:37
+2025-11-13,Ransomware,Low,Investigating,Automated alert sequence #3732 detected on server cluster B.,alice_k,2025-11-13 17:43:37
+2025-05-04,SQL Injection,Critical,Resolved,Automated alert sequence #7153 detected on server cluster C.,admin,2025-05-04 17:43:37
+2025-04-23,SQL Injection,Critical,Investigating,Automated alert sequence #7341 detected on server cluster C.,rohit_r,2025-04-23 17:43:37
+2025-11-07,Intrusion,Medium,Resolved,Automated alert sequence #7150 detected on server cluster A.,rohit_r,2025-11-07 17:43:37
+2025-10-30,Phishing,Medium,Open,Automated alert sequence #8638 detected on server cluster C.,jsmith,2025-10-30 17:43:37
+2025-09-05,Ransomware,Medium,Open,Automated alert sequence #7795 detected on server cluster B.,alice_k,2025-09-05 17:43:37
+2025-03-17,Intrusion,Low,Open,Automated alert sequence #7953 detected on server cluster C.,alice_k,2025-03-17 17:43:37
+2025-01-04,Ransomware,Medium,Open,Automated alert sequence #9581 detected on server cluster B.,bdoe,2025-01-04 17:43:37
+2025-03-18,Ransomware,Critical,Open,Automated alert sequence #3082 detected on server cluster A.,bdoe,2025-03-18 17:43:37
+2025-09-06,Intrusion,Low,Investigating,Automated alert sequence #5808 detected on server cluster B.,bdoe,2025-09-06 17:43:37
+2025-07-18,DDoS,High,Resolved,Automated alert sequence #8208 detected on server cluster B.,bdoe,2025-07-18 17:43:37
+2025-09-30,Ransomware,Medium,Investigating,Automated alert sequence #2870 detected on server cluster C.,system_monitor,2025-09-30 17:43:37
+2025-11-07,Malware,Medium,Resolved,Automated alert sequence #3601 detected on server cluster B.,bdoe,2025-11-07 17:43:37
+2025-09-27,Ransomware,Critical,Resolved,Automated alert sequence #8890 detected on server cluster B.,jsmith,2025-09-27 17:43:37
+2025-10-11,Malware,Medium,Open,Automated alert sequence #5480 detected on server cluster C.,admin,2025-10-11 17:43:37
+2025-10-13,Malware,Critical,Resolved,Automated alert sequence #4888 detected on server cluster C.,bdoe,2025-10-13 17:43:37
+2025-02-16,DDoS,Critical,Resolved,Automated alert sequence #8284 detected on server cluster A.,alice_k,2025-02-16 17:43:37
+2025-06-26,Malware,Medium,Open,Automated alert sequence #3839 detected on server cluster C.,rohit_r,2025-06-26 17:43:37
+2025-03-16,Ransomware,Medium,Investigating,Automated alert sequence #5066 detected on server cluster A.,admin,2025-03-16 17:43:37
+2025-09-30,Phishing,Critical,Resolved,Automated alert sequence #3960 detected on server cluster C.,alice_k,2025-09-30 17:43:37
+2025-07-06,Ransomware,Critical,Investigating,Automated alert sequence #6289 detected on server cluster C.,alice_k,2025-07-06 17:43:37
+2025-09-20,Phishing,Low,Investigating,Automated alert sequence #6717 detected on server cluster B.,jsmith,2025-09-20 17:43:37
+2025-01-14,Phishing,Critical,Investigating,Automated alert sequence #1852 detected on server cluster A.,admin,2025-01-14 17:43:37
+2025-02-18,Phishing,Medium,Closed,Automated alert sequence #5652 detected on server cluster A.,system_monitor,2025-02-18 17:43:37
+2025-09-26,Ransomware,Medium,Closed,Automated alert sequence #8734 detected on server cluster B.,system_monitor,2025-09-26 17:43:37
+2025-01-04,Malware,Low,Closed,Automated alert sequence #5530 detected on server cluster B.,admin,2025-01-04 17:43:37
+2025-03-09,SQL Injection,Critical,Resolved,Automated alert sequence #2719 detected on server cluster A.,rohit_r,2025-03-09 17:43:37
+2025-03-24,SQL Injection,Low,Investigating,Automated alert sequence #7756 detected on server cluster B.,bdoe,2025-03-24 17:43:37
+2025-10-06,DDoS,Low,Resolved,Automated alert sequence #5684 detected on server cluster B.,rohit_r,2025-10-06 17:43:37
+2025-05-14,DDoS,High,Closed,Automated alert sequence #1257 detected on server cluster C.,jsmith,2025-05-14 17:43:37
+2025-01-21,Phishing,Medium,Closed,Automated alert sequence #7274 detected on server cluster C.,rohit_r,2025-01-21 17:43:37
+2025-01-13,Intrusion,Critical,Investigating,Automated alert sequence #6380 detected on server cluster A.,rohit_r,2025-01-13 17:43:37
+2025-05-15,Ransomware,Critical,Open,Automated alert sequence #9272 detected on server cluster B.,jsmith,2025-05-15 17:43:37
+2025-04-16,Ransomware,Medium,Investigating,Automated alert sequence #2617 detected on server cluster A.,system_monitor,2025-04-16 17:43:37
+2025-08-13,Malware,Medium,Open,Automated alert sequence #6983 detected on server cluster B.,jsmith,2025-08-13 17:43:37
+2025-10-18,Intrusion,Low,Closed,Automated alert sequence #7339 detected on server cluster B.,rohit_r,2025-10-18 17:43:37
+2025-08-18,DDoS,Medium,Open,Automated alert sequence #2669 detected on server cluster A.,jsmith,2025-08-18 17:43:37
+2024-12-30,Phishing,Low,Open,Automated alert sequence #1473 detected on server cluster A.,bdoe,2024-12-30 17:43:37
+2025-04-25,Intrusion,Medium,Closed,Automated alert sequence #6935 detected on server cluster A.,rohit_r,2025-04-25 17:43:37
+2025-03-19,Intrusion,High,Resolved,Automated alert sequence #7406 detected on server cluster B.,jsmith,2025-03-19 17:43:37
+2025-01-18,DDoS,High,Investigating,Automated alert sequence #4619 detected on server cluster C.,system_monitor,2025-01-18 17:43:37
+2025-07-15,Intrusion,Medium,Closed,Automated alert sequence #4692 detected on server cluster C.,admin,2025-07-15 17:43:37
+2025-09-23,SQL Injection,Critical,Resolved,Automated alert sequence #8358 detected on server cluster B.,system_monitor,2025-09-23 17:43:37
+2025-11-08,Malware,Low,Open,Automated alert sequence #6517 detected on server cluster B.,jsmith,2025-11-08 17:43:37
+2025-03-21,Malware,Critical,Resolved,Automated alert sequence #5386 detected on server cluster A.,system_monitor,2025-03-21 17:43:37
+2025-04-01,SQL Injection,Low,Resolved,Automated alert sequence #5006 detected on server cluster B.,alice_k,2025-04-01 17:43:37
+2025-11-05,DDoS,Low,Closed,Automated alert sequence #5657 detected on server cluster B.,bdoe,2025-11-05 17:43:37
+2025-01-02,SQL Injection,Low,Closed,Automated alert sequence #6238 detected on server cluster C.,admin,2025-01-02 17:43:37
+2025-02-14,Ransomware,Critical,Closed,Automated alert sequence #3322 detected on server cluster B.,bdoe,2025-02-14 17:43:37
+2025-10-30,Malware,Medium,Open,Automated alert sequence #3991 detected on server cluster B.,system_monitor,2025-10-30 17:43:37
+2025-01-29,SQL Injection,High,Investigating,Automated alert sequence #1513 detected on server cluster A.,rohit_r,2025-01-29 17:43:37
+2025-10-31,DDoS,Medium,Investigating,Automated alert sequence #1625 detected on server cluster C.,system_monitor,2025-10-31 17:43:37
+2025-05-02,SQL Injection,Critical,Open,Automated alert sequence #3423 detected on server cluster B.,rohit_r,2025-05-02 17:43:37
+2024-12-25,DDoS,High,Closed,Automated alert sequence #9058 detected on server cluster C.,admin,2024-12-25 17:43:37
+2025-04-19,Malware,Medium,Open,Automated alert sequence #7719 detected on server cluster C.,alice_k,2025-04-19 17:43:37

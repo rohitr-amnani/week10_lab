@@ -1,0 +1,501 @@
+ticket_id,priority,status,category,subject,description,created_date,resolved_date,assigned_to,created_at
+TICKET-0001,Low,Closed,Network,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-09-06,2025-09-09,admin,2025-09-06 17:43:37
+TICKET-0002,High,Open,Access,Issue detected with server.,User reported intermittent connectivity issues.,2025-06-12,,alice_k,2025-06-12 17:43:37
+TICKET-0003,Low,Open,Hardware,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-11-19,,rohit_r,2025-11-19 17:43:37
+TICKET-0004,High,Closed,Hardware,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-11-19,2025-11-23,admin,2025-11-19 17:43:37
+TICKET-0005,Low,Open,Access,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-09-23,,rohit_r,2025-09-23 17:43:37
+TICKET-0006,Low,In Progress,Hardware,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-08-20,,system_monitor,2025-08-20 17:43:37
+TICKET-0007,Medium,In Progress,Hardware,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-10-09,,admin,2025-10-09 17:43:37
+TICKET-0008,Low,Closed,Hardware,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-11-17,2025-11-20,jsmith,2025-11-17 17:43:37
+TICKET-0009,Low,Open,Software,Issue detected with email.,User reported intermittent connectivity issues.,2025-07-15,,jsmith,2025-07-15 17:43:37
+TICKET-0010,Low,Resolved,Hardware,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-08-09,2025-08-11,system_monitor,2025-08-09 17:43:37
+TICKET-0011,Medium,Open,Access,Issue detected with email.,User reported intermittent connectivity issues.,2025-11-22,,rohit_r,2025-11-22 17:43:37
+TICKET-0012,Low,In Progress,Network,Issue detected with server.,User reported intermittent connectivity issues.,2025-10-26,,system_monitor,2025-10-26 17:43:37
+TICKET-0013,Low,Pending,Network,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-08-29,,rohit_r,2025-08-29 17:43:37
+TICKET-0014,High,Open,Hardware,Issue detected with email.,User reported intermittent connectivity issues.,2025-07-29,,bdoe,2025-07-29 17:43:37
+TICKET-0015,High,In Progress,Access,Issue detected with server.,User reported intermittent connectivity issues.,2025-07-31,,alice_k,2025-07-31 17:43:37
+TICKET-0016,High,Resolved,Access,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-08-28,2025-09-02,system_monitor,2025-08-28 17:43:37
+TICKET-0017,High,Pending,Access,Issue detected with server.,User reported intermittent connectivity issues.,2025-06-24,,alice_k,2025-06-24 17:43:37
+TICKET-0018,Medium,Resolved,Hardware,Issue detected with email.,User reported intermittent connectivity issues.,2025-08-17,2025-08-20,rohit_r,2025-08-17 17:43:37
+TICKET-0019,Low,Open,Hardware,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-11-30,,system_monitor,2025-11-30 17:43:37
+TICKET-0020,Low,Closed,Software,Issue detected with printer.,User reported intermittent connectivity issues.,2025-11-07,2025-11-09,system_monitor,2025-11-07 17:43:37
+TICKET-0021,Low,Resolved,Access,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-08-29,2025-09-02,rohit_r,2025-08-29 17:43:37
+TICKET-0022,Medium,Pending,Network,Issue detected with email.,User reported intermittent connectivity issues.,2025-08-25,,admin,2025-08-25 17:43:37
+TICKET-0023,Medium,Open,Network,Issue detected with printer.,User reported intermittent connectivity issues.,2025-07-19,,jsmith,2025-07-19 17:43:37
+TICKET-0024,High,Resolved,Hardware,Issue detected with printer.,User reported intermittent connectivity issues.,2025-10-01,2025-10-06,rohit_r,2025-10-01 17:43:37
+TICKET-0025,Low,Open,Network,Issue detected with server.,User reported intermittent connectivity issues.,2025-10-29,,system_monitor,2025-10-29 17:43:37
+TICKET-0026,Medium,Resolved,Network,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-07-21,2025-07-22,bdoe,2025-07-21 17:43:37
+TICKET-0027,Medium,Open,Hardware,Issue detected with email.,User reported intermittent connectivity issues.,2025-07-11,,bdoe,2025-07-11 17:43:37
+TICKET-0028,Low,Resolved,Hardware,Issue detected with printer.,User reported intermittent connectivity issues.,2025-10-25,2025-10-26,jsmith,2025-10-25 17:43:37
+TICKET-0029,Low,Closed,Software,Issue detected with email.,User reported intermittent connectivity issues.,2025-07-14,2025-07-19,jsmith,2025-07-14 17:43:37
+TICKET-0030,Medium,Closed,Access,Issue detected with email.,User reported intermittent connectivity issues.,2025-11-20,2025-11-22,rohit_r,2025-11-20 17:43:37
+TICKET-0031,Medium,Open,Hardware,Issue detected with server.,User reported intermittent connectivity issues.,2025-07-05,,alice_k,2025-07-05 17:43:37
+TICKET-0032,Medium,In Progress,Access,Issue detected with server.,User reported intermittent connectivity issues.,2025-08-13,,jsmith,2025-08-13 17:43:37
+TICKET-0033,High,Open,Access,Issue detected with printer.,User reported intermittent connectivity issues.,2025-10-24,,bdoe,2025-10-24 17:43:37
+TICKET-0034,Low,In Progress,Access,Issue detected with server.,User reported intermittent connectivity issues.,2025-11-01,,admin,2025-11-01 17:43:37
+TICKET-0035,Medium,Closed,Software,Issue detected with email.,User reported intermittent connectivity issues.,2025-07-10,2025-07-13,admin,2025-07-10 17:43:37
+TICKET-0036,High,Pending,Software,Issue detected with printer.,User reported intermittent connectivity issues.,2025-11-26,,admin,2025-11-26 17:43:37
+TICKET-0037,Medium,In Progress,Network,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-07-24,,rohit_r,2025-07-24 17:43:37
+TICKET-0038,High,Open,Software,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-09-06,,system_monitor,2025-09-06 17:43:37
+TICKET-0039,High,Resolved,Software,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-09-22,2025-09-27,admin,2025-09-22 17:43:37
+TICKET-0040,High,Closed,Network,Issue detected with email.,User reported intermittent connectivity issues.,2025-06-29,2025-07-04,admin,2025-06-29 17:43:37
+TICKET-0041,Medium,Open,Access,Issue detected with server.,User reported intermittent connectivity issues.,2025-10-04,,admin,2025-10-04 17:43:37
+TICKET-0042,Medium,Pending,Access,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-08-21,,rohit_r,2025-08-21 17:43:37
+TICKET-0043,Medium,Pending,Access,Issue detected with email.,User reported intermittent connectivity issues.,2025-08-13,,rohit_r,2025-08-13 17:43:37
+TICKET-0044,Low,Pending,Hardware,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-07-02,,rohit_r,2025-07-02 17:43:37
+TICKET-0045,Low,Closed,Software,Issue detected with printer.,User reported intermittent connectivity issues.,2025-07-04,2025-07-08,system_monitor,2025-07-04 17:43:37
+TICKET-0046,Medium,Open,Software,Issue detected with server.,User reported intermittent connectivity issues.,2025-09-25,,admin,2025-09-25 17:43:37
+TICKET-0047,Medium,Resolved,Access,Issue detected with server.,User reported intermittent connectivity issues.,2025-09-07,2025-09-09,jsmith,2025-09-07 17:43:37
+TICKET-0048,Low,Closed,Software,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-08-25,2025-08-26,alice_k,2025-08-25 17:43:37
+TICKET-0049,Medium,Closed,Network,Issue detected with printer.,User reported intermittent connectivity issues.,2025-11-10,2025-11-12,admin,2025-11-10 17:43:37
+TICKET-0050,Medium,Pending,Hardware,Issue detected with server.,User reported intermittent connectivity issues.,2025-11-24,,system_monitor,2025-11-24 17:43:37
+TICKET-0051,Medium,Open,Access,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-06-17,,admin,2025-06-17 17:43:37
+TICKET-0052,Medium,In Progress,Access,Issue detected with printer.,User reported intermittent connectivity issues.,2025-07-31,,rohit_r,2025-07-31 17:43:37
+TICKET-0053,Medium,Pending,Software,Issue detected with email.,User reported intermittent connectivity issues.,2025-11-07,,bdoe,2025-11-07 17:43:37
+TICKET-0054,Low,Closed,Access,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-08-17,2025-08-20,admin,2025-08-17 17:43:37
+TICKET-0055,High,In Progress,Software,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-06-25,,admin,2025-06-25 17:43:37
+TICKET-0056,Low,Open,Software,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-07-21,,jsmith,2025-07-21 17:43:37
+TICKET-0057,Medium,Resolved,Access,Issue detected with email.,User reported intermittent connectivity issues.,2025-11-09,2025-11-11,rohit_r,2025-11-09 17:43:37
+TICKET-0058,High,Pending,Hardware,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-06-22,,admin,2025-06-22 17:43:37
+TICKET-0059,Medium,Resolved,Software,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-08-10,2025-08-13,admin,2025-08-10 17:43:37
+TICKET-0060,Low,Closed,Access,Issue detected with printer.,User reported intermittent connectivity issues.,2025-08-23,2025-08-24,system_monitor,2025-08-23 17:43:37
+TICKET-0061,Medium,In Progress,Access,Issue detected with server.,User reported intermittent connectivity issues.,2025-06-23,,admin,2025-06-23 17:43:37
+TICKET-0062,High,Resolved,Software,Issue detected with email.,User reported intermittent connectivity issues.,2025-09-06,2025-09-09,rohit_r,2025-09-06 17:43:37
+TICKET-0063,Low,Open,Access,Issue detected with printer.,User reported intermittent connectivity issues.,2025-10-24,,bdoe,2025-10-24 17:43:37
+TICKET-0064,High,Pending,Software,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-08-25,,admin,2025-08-25 17:43:37
+TICKET-0065,Low,Open,Hardware,Issue detected with email.,User reported intermittent connectivity issues.,2025-09-15,,bdoe,2025-09-15 17:43:37
+TICKET-0066,Low,Open,Access,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-06-24,,admin,2025-06-24 17:43:37
+TICKET-0067,High,In Progress,Network,Issue detected with email.,User reported intermittent connectivity issues.,2025-07-02,,alice_k,2025-07-02 17:43:37
+TICKET-0068,Low,Open,Network,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-11-02,,bdoe,2025-11-02 17:43:37
+TICKET-0069,Low,Pending,Access,Issue detected with printer.,User reported intermittent connectivity issues.,2025-11-14,,jsmith,2025-11-14 17:43:37
+TICKET-0070,Low,Closed,Software,Issue detected with server.,User reported intermittent connectivity issues.,2025-06-11,2025-06-13,jsmith,2025-06-11 17:43:37
+TICKET-0071,Medium,In Progress,Hardware,Issue detected with server.,User reported intermittent connectivity issues.,2025-07-22,,admin,2025-07-22 17:43:37
+TICKET-0072,Medium,Open,Software,Issue detected with printer.,User reported intermittent connectivity issues.,2025-07-30,,rohit_r,2025-07-30 17:43:37
+TICKET-0073,Medium,Pending,Hardware,Issue detected with server.,User reported intermittent connectivity issues.,2025-07-22,,admin,2025-07-22 17:43:37
+TICKET-0074,High,Closed,Software,Issue detected with printer.,User reported intermittent connectivity issues.,2025-07-19,2025-07-24,alice_k,2025-07-19 17:43:37
+TICKET-0075,Medium,Open,Software,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-10-14,,jsmith,2025-10-14 17:43:37
+TICKET-0076,High,Closed,Access,Issue detected with server.,User reported intermittent connectivity issues.,2025-10-18,2025-10-22,rohit_r,2025-10-18 17:43:37
+TICKET-0077,High,In Progress,Network,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-11-26,,admin,2025-11-26 17:43:37
+TICKET-0078,Medium,Resolved,Access,Issue detected with printer.,User reported intermittent connectivity issues.,2025-09-06,2025-09-09,alice_k,2025-09-06 17:43:37
+TICKET-0079,Medium,Closed,Hardware,Issue detected with email.,User reported intermittent connectivity issues.,2025-06-18,2025-06-22,jsmith,2025-06-18 17:43:37
+TICKET-0080,Low,In Progress,Software,Issue detected with printer.,User reported intermittent connectivity issues.,2025-08-24,,rohit_r,2025-08-24 17:43:37
+TICKET-0081,Medium,In Progress,Network,Issue detected with email.,User reported intermittent connectivity issues.,2025-10-15,,system_monitor,2025-10-15 17:43:37
+TICKET-0082,High,Resolved,Network,Issue detected with email.,User reported intermittent connectivity issues.,2025-07-11,2025-07-13,rohit_r,2025-07-11 17:43:37
+TICKET-0083,High,Closed,Access,Issue detected with server.,User reported intermittent connectivity issues.,2025-07-31,2025-08-04,bdoe,2025-07-31 17:43:37
+TICKET-0084,Medium,Pending,Hardware,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-08-19,,admin,2025-08-19 17:43:37
+TICKET-0085,Medium,Closed,Access,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-10-02,2025-10-04,jsmith,2025-10-02 17:43:37
+TICKET-0086,High,Closed,Network,Issue detected with printer.,User reported intermittent connectivity issues.,2025-10-10,2025-10-12,bdoe,2025-10-10 17:43:37
+TICKET-0087,Low,Open,Software,Issue detected with server.,User reported intermittent connectivity issues.,2025-11-01,,jsmith,2025-11-01 17:43:37
+TICKET-0088,High,Open,Network,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-11-03,,alice_k,2025-11-03 17:43:37
+TICKET-0089,Low,Pending,Access,Issue detected with email.,User reported intermittent connectivity issues.,2025-08-21,,bdoe,2025-08-21 17:43:37
+TICKET-0090,Medium,Resolved,Hardware,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-10-08,2025-10-10,bdoe,2025-10-08 17:43:37
+TICKET-0091,Low,Open,Software,Issue detected with printer.,User reported intermittent connectivity issues.,2025-09-23,,system_monitor,2025-09-23 17:43:37
+TICKET-0092,Medium,Open,Access,Issue detected with printer.,User reported intermittent connectivity issues.,2025-10-14,,bdoe,2025-10-14 17:43:37
+TICKET-0093,High,Pending,Access,Issue detected with email.,User reported intermittent connectivity issues.,2025-10-09,,alice_k,2025-10-09 17:43:37
+TICKET-0094,Medium,Open,Network,Issue detected with printer.,User reported intermittent connectivity issues.,2025-07-17,,rohit_r,2025-07-17 17:43:37
+TICKET-0095,Low,Pending,Access,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-08-15,,alice_k,2025-08-15 17:43:37
+TICKET-0096,High,Open,Access,Issue detected with email.,User reported intermittent connectivity issues.,2025-10-27,,rohit_r,2025-10-27 17:43:37
+TICKET-0097,Medium,Open,Software,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-08-28,,rohit_r,2025-08-28 17:43:37
+TICKET-0098,Low,Pending,Access,Issue detected with printer.,User reported intermittent connectivity issues.,2025-09-18,,admin,2025-09-18 17:43:37
+TICKET-0099,High,In Progress,Software,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-08-24,,alice_k,2025-08-24 17:43:37
+TICKET-0100,High,Resolved,Network,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-09-22,2025-09-25,admin,2025-09-22 17:43:37
+TICKET-0101,Low,Closed,Software,Issue detected with email.,User reported intermittent connectivity issues.,2025-10-22,2025-10-23,rohit_r,2025-10-22 17:43:37
+TICKET-0102,High,Open,Software,Issue detected with server.,User reported intermittent connectivity issues.,2025-10-03,,system_monitor,2025-10-03 17:43:37
+TICKET-0103,High,Closed,Access,Issue detected with server.,User reported intermittent connectivity issues.,2025-06-27,2025-07-02,jsmith,2025-06-27 17:43:37
+TICKET-0104,Low,In Progress,Network,Issue detected with email.,User reported intermittent connectivity issues.,2025-08-09,,jsmith,2025-08-09 17:43:37
+TICKET-0105,Low,Closed,Hardware,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-09-18,2025-09-23,rohit_r,2025-09-18 17:43:37
+TICKET-0106,Medium,In Progress,Access,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-08-29,,alice_k,2025-08-29 17:43:37
+TICKET-0107,Low,Pending,Access,Issue detected with email.,User reported intermittent connectivity issues.,2025-09-26,,system_monitor,2025-09-26 17:43:37
+TICKET-0108,High,In Progress,Software,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-11-17,,admin,2025-11-17 17:43:37
+TICKET-0109,Medium,In Progress,Network,Issue detected with printer.,User reported intermittent connectivity issues.,2025-08-16,,bdoe,2025-08-16 17:43:37
+TICKET-0110,High,Resolved,Software,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-10-23,2025-10-27,alice_k,2025-10-23 17:43:37
+TICKET-0111,High,Pending,Access,Issue detected with printer.,User reported intermittent connectivity issues.,2025-09-18,,admin,2025-09-18 17:43:37
+TICKET-0112,Medium,Closed,Network,Issue detected with printer.,User reported intermittent connectivity issues.,2025-10-19,2025-10-22,bdoe,2025-10-19 17:43:37
+TICKET-0113,Medium,In Progress,Network,Issue detected with server.,User reported intermittent connectivity issues.,2025-10-08,,system_monitor,2025-10-08 17:43:37
+TICKET-0114,Low,In Progress,Software,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-09-01,,system_monitor,2025-09-01 17:43:37
+TICKET-0115,Medium,In Progress,Software,Issue detected with email.,User reported intermittent connectivity issues.,2025-06-23,,jsmith,2025-06-23 17:43:37
+TICKET-0116,High,Pending,Hardware,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-09-28,,bdoe,2025-09-28 17:43:37
+TICKET-0117,Medium,Closed,Network,Issue detected with email.,User reported intermittent connectivity issues.,2025-08-28,2025-09-01,alice_k,2025-08-28 17:43:37
+TICKET-0118,Medium,In Progress,Software,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-09-11,,bdoe,2025-09-11 17:43:37
+TICKET-0119,High,Pending,Hardware,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-06-15,,alice_k,2025-06-15 17:43:37
+TICKET-0120,Medium,Resolved,Hardware,Issue detected with printer.,User reported intermittent connectivity issues.,2025-08-16,2025-08-20,rohit_r,2025-08-16 17:43:37
+TICKET-0121,Medium,Pending,Network,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-06-07,,bdoe,2025-06-07 17:43:37
+TICKET-0122,Low,Closed,Access,Issue detected with printer.,User reported intermittent connectivity issues.,2025-08-18,2025-08-23,rohit_r,2025-08-18 17:43:37
+TICKET-0123,Low,Resolved,Hardware,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-12-01,2025-12-06,admin,2025-12-01 17:43:37
+TICKET-0124,High,Closed,Hardware,Issue detected with email.,User reported intermittent connectivity issues.,2025-06-08,2025-06-13,system_monitor,2025-06-08 17:43:37
+TICKET-0125,Medium,In Progress,Software,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-08-14,,jsmith,2025-08-14 17:43:37
+TICKET-0126,Medium,Open,Access,Issue detected with email.,User reported intermittent connectivity issues.,2025-09-18,,system_monitor,2025-09-18 17:43:37
+TICKET-0127,Medium,Resolved,Network,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-06-07,2025-06-10,alice_k,2025-06-07 17:43:37
+TICKET-0128,High,Resolved,Software,Issue detected with printer.,User reported intermittent connectivity issues.,2025-07-25,2025-07-28,alice_k,2025-07-25 17:43:37
+TICKET-0129,Low,Pending,Hardware,Issue detected with email.,User reported intermittent connectivity issues.,2025-07-09,,alice_k,2025-07-09 17:43:37
+TICKET-0130,Medium,Pending,Network,Issue detected with server.,User reported intermittent connectivity issues.,2025-12-02,,admin,2025-12-02 17:43:37
+TICKET-0131,High,In Progress,Software,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-09-25,,admin,2025-09-25 17:43:37
+TICKET-0132,Low,Resolved,Hardware,Issue detected with server.,User reported intermittent connectivity issues.,2025-08-06,2025-08-11,rohit_r,2025-08-06 17:43:37
+TICKET-0133,High,In Progress,Access,Issue detected with email.,User reported intermittent connectivity issues.,2025-11-11,,admin,2025-11-11 17:43:37
+TICKET-0134,Low,Open,Software,Issue detected with printer.,User reported intermittent connectivity issues.,2025-08-23,,admin,2025-08-23 17:43:37
+TICKET-0135,High,Open,Access,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-06-11,,rohit_r,2025-06-11 17:43:37
+TICKET-0136,Medium,Open,Network,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-11-18,,rohit_r,2025-11-18 17:43:37
+TICKET-0137,Low,Open,Access,Issue detected with server.,User reported intermittent connectivity issues.,2025-07-17,,admin,2025-07-17 17:43:37
+TICKET-0138,Medium,Resolved,Network,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-09-03,2025-09-06,bdoe,2025-09-03 17:43:37
+TICKET-0139,Medium,In Progress,Software,Issue detected with email.,User reported intermittent connectivity issues.,2025-11-19,,rohit_r,2025-11-19 17:43:37
+TICKET-0140,High,Open,Access,Issue detected with printer.,User reported intermittent connectivity issues.,2025-10-02,,bdoe,2025-10-02 17:43:37
+TICKET-0141,High,Open,Network,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-08-13,,rohit_r,2025-08-13 17:43:37
+TICKET-0142,Medium,In Progress,Software,Issue detected with printer.,User reported intermittent connectivity issues.,2025-07-10,,system_monitor,2025-07-10 17:43:37
+TICKET-0143,Low,Resolved,Access,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-09-16,2025-09-17,admin,2025-09-16 17:43:37
+TICKET-0144,High,Pending,Software,Issue detected with email.,User reported intermittent connectivity issues.,2025-09-21,,admin,2025-09-21 17:43:37
+TICKET-0145,High,Pending,Hardware,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-07-19,,alice_k,2025-07-19 17:43:37
+TICKET-0146,Medium,Resolved,Access,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-08-08,2025-08-11,rohit_r,2025-08-08 17:43:37
+TICKET-0147,Low,Closed,Access,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-08-17,2025-08-22,rohit_r,2025-08-17 17:43:37
+TICKET-0148,Low,Pending,Hardware,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-06-23,,alice_k,2025-06-23 17:43:37
+TICKET-0149,High,Resolved,Access,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-09-28,2025-09-29,rohit_r,2025-09-28 17:43:37
+TICKET-0150,High,In Progress,Software,Issue detected with server.,User reported intermittent connectivity issues.,2025-11-18,,bdoe,2025-11-18 17:43:37
+TICKET-0151,Low,Open,Access,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-12-03,,alice_k,2025-12-03 17:43:37
+TICKET-0152,Medium,Closed,Network,Issue detected with printer.,User reported intermittent connectivity issues.,2025-12-02,2025-12-07,rohit_r,2025-12-02 17:43:37
+TICKET-0153,High,Open,Software,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-09-08,,admin,2025-09-08 17:43:37
+TICKET-0154,Low,In Progress,Network,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-07-01,,alice_k,2025-07-01 17:43:37
+TICKET-0155,High,Open,Access,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-07-11,,jsmith,2025-07-11 17:43:37
+TICKET-0156,Low,Open,Hardware,Issue detected with server.,User reported intermittent connectivity issues.,2025-07-31,,alice_k,2025-07-31 17:43:37
+TICKET-0157,High,Open,Network,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-09-15,,jsmith,2025-09-15 17:43:37
+TICKET-0158,Medium,In Progress,Network,Issue detected with email.,User reported intermittent connectivity issues.,2025-10-09,,system_monitor,2025-10-09 17:43:37
+TICKET-0159,High,Open,Network,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-10-12,,rohit_r,2025-10-12 17:43:37
+TICKET-0160,Low,Resolved,Hardware,Issue detected with email.,User reported intermittent connectivity issues.,2025-09-05,2025-09-09,rohit_r,2025-09-05 17:43:37
+TICKET-0161,Low,Resolved,Access,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-06-13,2025-06-14,admin,2025-06-13 17:43:37
+TICKET-0162,Low,Open,Hardware,Issue detected with email.,User reported intermittent connectivity issues.,2025-08-19,,rohit_r,2025-08-19 17:43:37
+TICKET-0163,High,In Progress,Hardware,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-07-11,,rohit_r,2025-07-11 17:43:37
+TICKET-0164,Low,In Progress,Hardware,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-07-22,,admin,2025-07-22 17:43:37
+TICKET-0165,Medium,Open,Network,Issue detected with printer.,User reported intermittent connectivity issues.,2025-11-14,,alice_k,2025-11-14 17:43:37
+TICKET-0166,High,Pending,Hardware,Issue detected with email.,User reported intermittent connectivity issues.,2025-07-22,,alice_k,2025-07-22 17:43:37
+TICKET-0167,High,In Progress,Network,Issue detected with server.,User reported intermittent connectivity issues.,2025-07-20,,rohit_r,2025-07-20 17:43:37
+TICKET-0168,Medium,Closed,Network,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-11-19,2025-11-22,admin,2025-11-19 17:43:37
+TICKET-0169,Medium,Closed,Network,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-10-07,2025-10-10,alice_k,2025-10-07 17:43:37
+TICKET-0170,Medium,Closed,Network,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-08-04,2025-08-08,bdoe,2025-08-04 17:43:37
+TICKET-0171,High,Closed,Hardware,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-09-13,2025-09-18,rohit_r,2025-09-13 17:43:37
+TICKET-0172,Low,Resolved,Hardware,Issue detected with server.,User reported intermittent connectivity issues.,2025-11-03,2025-11-06,system_monitor,2025-11-03 17:43:37
+TICKET-0173,High,In Progress,Network,Issue detected with email.,User reported intermittent connectivity issues.,2025-09-25,,system_monitor,2025-09-25 17:43:37
+TICKET-0174,Low,Pending,Hardware,Issue detected with printer.,User reported intermittent connectivity issues.,2025-08-10,,admin,2025-08-10 17:43:37
+TICKET-0175,Medium,Resolved,Network,Issue detected with printer.,User reported intermittent connectivity issues.,2025-09-09,2025-09-13,alice_k,2025-09-09 17:43:37
+TICKET-0176,Medium,Pending,Access,Issue detected with server.,User reported intermittent connectivity issues.,2025-07-13,,jsmith,2025-07-13 17:43:37
+TICKET-0177,Medium,In Progress,Network,Issue detected with email.,User reported intermittent connectivity issues.,2025-09-19,,alice_k,2025-09-19 17:43:37
+TICKET-0178,High,Resolved,Access,Issue detected with server.,User reported intermittent connectivity issues.,2025-11-08,2025-11-12,jsmith,2025-11-08 17:43:37
+TICKET-0179,Medium,Resolved,Hardware,Issue detected with server.,User reported intermittent connectivity issues.,2025-07-16,2025-07-19,bdoe,2025-07-16 17:43:37
+TICKET-0180,Medium,Resolved,Access,Issue detected with printer.,User reported intermittent connectivity issues.,2025-09-03,2025-09-07,system_monitor,2025-09-03 17:43:37
+TICKET-0181,Low,Closed,Access,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-11-17,2025-11-20,system_monitor,2025-11-17 17:43:37
+TICKET-0182,High,Closed,Hardware,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-07-05,2025-07-06,admin,2025-07-05 17:43:37
+TICKET-0183,Low,Open,Network,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-10-05,,admin,2025-10-05 17:43:37
+TICKET-0184,Medium,Resolved,Access,Issue detected with email.,User reported intermittent connectivity issues.,2025-11-27,2025-11-29,admin,2025-11-27 17:43:37
+TICKET-0185,Low,In Progress,Network,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-08-16,,alice_k,2025-08-16 17:43:37
+TICKET-0186,High,Open,Hardware,Issue detected with server.,User reported intermittent connectivity issues.,2025-08-01,,bdoe,2025-08-01 17:43:37
+TICKET-0187,Low,Open,Software,Issue detected with email.,User reported intermittent connectivity issues.,2025-07-15,,bdoe,2025-07-15 17:43:37
+TICKET-0188,Low,In Progress,Network,Issue detected with server.,User reported intermittent connectivity issues.,2025-10-05,,jsmith,2025-10-05 17:43:37
+TICKET-0189,High,In Progress,Software,Issue detected with email.,User reported intermittent connectivity issues.,2025-11-25,,rohit_r,2025-11-25 17:43:37
+TICKET-0190,High,Pending,Access,Issue detected with printer.,User reported intermittent connectivity issues.,2025-12-02,,jsmith,2025-12-02 17:43:37
+TICKET-0191,High,Resolved,Hardware,Issue detected with printer.,User reported intermittent connectivity issues.,2025-09-25,2025-09-29,admin,2025-09-25 17:43:37
+TICKET-0192,High,Open,Network,Issue detected with email.,User reported intermittent connectivity issues.,2025-06-12,,rohit_r,2025-06-12 17:43:37
+TICKET-0193,High,Open,Hardware,Issue detected with email.,User reported intermittent connectivity issues.,2025-09-15,,admin,2025-09-15 17:43:37
+TICKET-0194,Medium,Pending,Access,Issue detected with email.,User reported intermittent connectivity issues.,2025-09-09,,system_monitor,2025-09-09 17:43:37
+TICKET-0195,Medium,In Progress,Network,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-11-16,,alice_k,2025-11-16 17:43:37
+TICKET-0196,Low,Pending,Access,Issue detected with server.,User reported intermittent connectivity issues.,2025-10-17,,admin,2025-10-17 17:43:37
+TICKET-0197,Low,In Progress,Software,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-11-29,,admin,2025-11-29 17:43:37
+TICKET-0198,Low,In Progress,Access,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-07-11,,admin,2025-07-11 17:43:37
+TICKET-0199,High,Open,Network,Issue detected with server.,User reported intermittent connectivity issues.,2025-12-04,,system_monitor,2025-12-04 17:43:37
+TICKET-0200,Low,In Progress,Access,Issue detected with email.,User reported intermittent connectivity issues.,2025-08-15,,admin,2025-08-15 17:43:37
+TICKET-0201,Low,In Progress,Software,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-11-10,,alice_k,2025-11-10 17:43:37
+TICKET-0202,Low,Closed,Hardware,Issue detected with printer.,User reported intermittent connectivity issues.,2025-09-07,2025-09-12,rohit_r,2025-09-07 17:43:37
+TICKET-0203,High,In Progress,Software,Issue detected with email.,User reported intermittent connectivity issues.,2025-08-21,,admin,2025-08-21 17:43:37
+TICKET-0204,Medium,Resolved,Software,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-10-21,2025-10-22,alice_k,2025-10-21 17:43:37
+TICKET-0205,Low,Open,Access,Issue detected with email.,User reported intermittent connectivity issues.,2025-07-09,,jsmith,2025-07-09 17:43:37
+TICKET-0206,Low,Pending,Hardware,Issue detected with email.,User reported intermittent connectivity issues.,2025-07-17,,system_monitor,2025-07-17 17:43:37
+TICKET-0207,High,Open,Access,Issue detected with printer.,User reported intermittent connectivity issues.,2025-11-27,,alice_k,2025-11-27 17:43:37
+TICKET-0208,Medium,Closed,Access,Issue detected with printer.,User reported intermittent connectivity issues.,2025-07-26,2025-07-27,bdoe,2025-07-26 17:43:37
+TICKET-0209,High,In Progress,Access,Issue detected with server.,User reported intermittent connectivity issues.,2025-09-07,,alice_k,2025-09-07 17:43:37
+TICKET-0210,Low,Pending,Software,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-06-22,,system_monitor,2025-06-22 17:43:37
+TICKET-0211,Medium,Closed,Network,Issue detected with printer.,User reported intermittent connectivity issues.,2025-06-28,2025-06-30,system_monitor,2025-06-28 17:43:37
+TICKET-0212,High,Closed,Software,Issue detected with email.,User reported intermittent connectivity issues.,2025-09-14,2025-09-15,bdoe,2025-09-14 17:43:37
+TICKET-0213,Medium,In Progress,Access,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-09-15,,jsmith,2025-09-15 17:43:37
+TICKET-0214,Medium,Open,Software,Issue detected with server.,User reported intermittent connectivity issues.,2025-11-24,,admin,2025-11-24 17:43:37
+TICKET-0215,Medium,Closed,Software,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-07-05,2025-07-07,bdoe,2025-07-05 17:43:37
+TICKET-0216,Low,Pending,Hardware,Issue detected with email.,User reported intermittent connectivity issues.,2025-10-17,,bdoe,2025-10-17 17:43:37
+TICKET-0217,High,Resolved,Software,Issue detected with server.,User reported intermittent connectivity issues.,2025-06-09,2025-06-14,rohit_r,2025-06-09 17:43:37
+TICKET-0218,Medium,In Progress,Hardware,Issue detected with server.,User reported intermittent connectivity issues.,2025-09-13,,bdoe,2025-09-13 17:43:37
+TICKET-0219,Medium,Closed,Network,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-09-05,2025-09-06,bdoe,2025-09-05 17:43:37
+TICKET-0220,Medium,Open,Software,Issue detected with printer.,User reported intermittent connectivity issues.,2025-07-30,,alice_k,2025-07-30 17:43:37
+TICKET-0221,High,Closed,Network,Issue detected with server.,User reported intermittent connectivity issues.,2025-10-19,2025-10-23,rohit_r,2025-10-19 17:43:37
+TICKET-0222,Low,Pending,Network,Issue detected with server.,User reported intermittent connectivity issues.,2025-08-18,,system_monitor,2025-08-18 17:43:37
+TICKET-0223,High,Closed,Access,Issue detected with email.,User reported intermittent connectivity issues.,2025-09-30,2025-10-05,jsmith,2025-09-30 17:43:37
+TICKET-0224,Medium,In Progress,Access,Issue detected with server.,User reported intermittent connectivity issues.,2025-08-21,,system_monitor,2025-08-21 17:43:37
+TICKET-0225,Medium,Open,Network,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-09-22,,alice_k,2025-09-22 17:43:37
+TICKET-0226,High,Closed,Software,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-07-29,2025-08-02,alice_k,2025-07-29 17:43:37
+TICKET-0227,High,Resolved,Network,Issue detected with email.,User reported intermittent connectivity issues.,2025-09-17,2025-09-20,system_monitor,2025-09-17 17:43:37
+TICKET-0228,Low,Pending,Access,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-08-08,,admin,2025-08-08 17:43:37
+TICKET-0229,Low,In Progress,Network,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-10-25,,alice_k,2025-10-25 17:43:37
+TICKET-0230,Medium,Closed,Network,Issue detected with server.,User reported intermittent connectivity issues.,2025-11-20,2025-11-21,alice_k,2025-11-20 17:43:37
+TICKET-0231,Medium,Open,Software,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-11-13,,alice_k,2025-11-13 17:43:37
+TICKET-0232,Medium,Resolved,Network,Issue detected with server.,User reported intermittent connectivity issues.,2025-10-22,2025-10-27,bdoe,2025-10-22 17:43:37
+TICKET-0233,High,Closed,Hardware,Issue detected with printer.,User reported intermittent connectivity issues.,2025-11-04,2025-11-07,jsmith,2025-11-04 17:43:37
+TICKET-0234,High,Open,Network,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-09-07,,system_monitor,2025-09-07 17:43:37
+TICKET-0235,Medium,Open,Network,Issue detected with printer.,User reported intermittent connectivity issues.,2025-08-07,,rohit_r,2025-08-07 17:43:37
+TICKET-0236,Medium,Resolved,Software,Issue detected with email.,User reported intermittent connectivity issues.,2025-07-26,2025-07-27,jsmith,2025-07-26 17:43:37
+TICKET-0237,High,Pending,Access,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-11-05,,admin,2025-11-05 17:43:37
+TICKET-0238,Low,Closed,Access,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-06-29,2025-07-01,bdoe,2025-06-29 17:43:37
+TICKET-0239,Low,Pending,Hardware,Issue detected with printer.,User reported intermittent connectivity issues.,2025-06-19,,system_monitor,2025-06-19 17:43:37
+TICKET-0240,High,Resolved,Access,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-11-29,2025-12-04,system_monitor,2025-11-29 17:43:37
+TICKET-0241,High,Pending,Access,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-09-24,,rohit_r,2025-09-24 17:43:37
+TICKET-0242,High,In Progress,Access,Issue detected with server.,User reported intermittent connectivity issues.,2025-10-09,,admin,2025-10-09 17:43:37
+TICKET-0243,High,Closed,Access,Issue detected with printer.,User reported intermittent connectivity issues.,2025-08-25,2025-08-27,rohit_r,2025-08-25 17:43:37
+TICKET-0244,High,In Progress,Software,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-06-14,,bdoe,2025-06-14 17:43:37
+TICKET-0245,High,In Progress,Access,Issue detected with printer.,User reported intermittent connectivity issues.,2025-11-03,,rohit_r,2025-11-03 17:43:37
+TICKET-0246,Medium,In Progress,Software,Issue detected with server.,User reported intermittent connectivity issues.,2025-08-04,,admin,2025-08-04 17:43:37
+TICKET-0247,High,Pending,Hardware,Issue detected with printer.,User reported intermittent connectivity issues.,2025-12-01,,bdoe,2025-12-01 17:43:37
+TICKET-0248,Low,Open,Software,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-10-23,,rohit_r,2025-10-23 17:43:37
+TICKET-0249,High,In Progress,Access,Issue detected with server.,User reported intermittent connectivity issues.,2025-07-01,,jsmith,2025-07-01 17:43:37
+TICKET-0250,Medium,Closed,Network,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-09-18,2025-09-22,alice_k,2025-09-18 17:43:37
+TICKET-0251,Medium,Open,Hardware,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-06-21,,alice_k,2025-06-21 17:43:37
+TICKET-0252,Low,Resolved,Network,Issue detected with printer.,User reported intermittent connectivity issues.,2025-09-10,2025-09-13,rohit_r,2025-09-10 17:43:37
+TICKET-0253,High,Open,Hardware,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-10-01,,bdoe,2025-10-01 17:43:37
+TICKET-0254,Medium,Resolved,Software,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-08-21,2025-08-22,admin,2025-08-21 17:43:37
+TICKET-0255,Low,Open,Hardware,Issue detected with email.,User reported intermittent connectivity issues.,2025-07-19,,alice_k,2025-07-19 17:43:37
+TICKET-0256,Low,Pending,Network,Issue detected with server.,User reported intermittent connectivity issues.,2025-10-02,,admin,2025-10-02 17:43:37
+TICKET-0257,Medium,Pending,Hardware,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-06-18,,jsmith,2025-06-18 17:43:37
+TICKET-0258,High,Pending,Hardware,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-07-07,,admin,2025-07-07 17:43:37
+TICKET-0259,High,Open,Hardware,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-06-29,,jsmith,2025-06-29 17:43:37
+TICKET-0260,High,Open,Software,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-10-12,,admin,2025-10-12 17:43:37
+TICKET-0261,Low,Closed,Hardware,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-09-08,2025-09-11,system_monitor,2025-09-08 17:43:37
+TICKET-0262,Low,Resolved,Access,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-09-22,2025-09-25,rohit_r,2025-09-22 17:43:37
+TICKET-0263,High,In Progress,Hardware,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-10-12,,bdoe,2025-10-12 17:43:37
+TICKET-0264,Medium,Open,Access,Issue detected with server.,User reported intermittent connectivity issues.,2025-08-23,,bdoe,2025-08-23 17:43:37
+TICKET-0265,High,Open,Network,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-09-06,,bdoe,2025-09-06 17:43:37
+TICKET-0266,High,Open,Hardware,Issue detected with email.,User reported intermittent connectivity issues.,2025-09-20,,bdoe,2025-09-20 17:43:37
+TICKET-0267,High,Open,Network,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-07-21,,rohit_r,2025-07-21 17:43:37
+TICKET-0268,Medium,In Progress,Access,Issue detected with server.,User reported intermittent connectivity issues.,2025-10-23,,jsmith,2025-10-23 17:43:37
+TICKET-0269,High,Pending,Software,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-08-29,,admin,2025-08-29 17:43:37
+TICKET-0270,Medium,Closed,Software,Issue detected with server.,User reported intermittent connectivity issues.,2025-11-01,2025-11-03,bdoe,2025-11-01 17:43:37
+TICKET-0271,Medium,In Progress,Hardware,Issue detected with server.,User reported intermittent connectivity issues.,2025-09-05,,jsmith,2025-09-05 17:43:37
+TICKET-0272,Medium,Resolved,Hardware,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-08-14,2025-08-17,rohit_r,2025-08-14 17:43:37
+TICKET-0273,High,Closed,Software,Issue detected with printer.,User reported intermittent connectivity issues.,2025-09-25,2025-09-30,bdoe,2025-09-25 17:43:37
+TICKET-0274,Medium,Resolved,Hardware,Issue detected with email.,User reported intermittent connectivity issues.,2025-06-20,2025-06-23,bdoe,2025-06-20 17:43:37
+TICKET-0275,Low,Closed,Access,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-07-24,2025-07-27,jsmith,2025-07-24 17:43:37
+TICKET-0276,Medium,Pending,Hardware,Issue detected with server.,User reported intermittent connectivity issues.,2025-06-26,,admin,2025-06-26 17:43:37
+TICKET-0277,High,Closed,Hardware,Issue detected with server.,User reported intermittent connectivity issues.,2025-10-02,2025-10-04,admin,2025-10-02 17:43:37
+TICKET-0278,Low,In Progress,Network,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-07-16,,system_monitor,2025-07-16 17:43:37
+TICKET-0279,Medium,Open,Hardware,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-07-23,,rohit_r,2025-07-23 17:43:37
+TICKET-0280,Medium,Pending,Software,Issue detected with server.,User reported intermittent connectivity issues.,2025-10-24,,alice_k,2025-10-24 17:43:37
+TICKET-0281,Medium,Resolved,Access,Issue detected with server.,User reported intermittent connectivity issues.,2025-06-29,2025-07-02,jsmith,2025-06-29 17:43:37
+TICKET-0282,Low,Pending,Network,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-08-12,,alice_k,2025-08-12 17:43:37
+TICKET-0283,High,Closed,Hardware,Issue detected with server.,User reported intermittent connectivity issues.,2025-11-03,2025-11-07,bdoe,2025-11-03 17:43:37
+TICKET-0284,Medium,Resolved,Network,Issue detected with server.,User reported intermittent connectivity issues.,2025-10-01,2025-10-05,admin,2025-10-01 17:43:37
+TICKET-0285,High,In Progress,Access,Issue detected with email.,User reported intermittent connectivity issues.,2025-10-31,,jsmith,2025-10-31 17:43:37
+TICKET-0286,High,Resolved,Hardware,Issue detected with printer.,User reported intermittent connectivity issues.,2025-08-06,2025-08-08,alice_k,2025-08-06 17:43:37
+TICKET-0287,Low,Pending,Software,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-06-16,,bdoe,2025-06-16 17:43:37
+TICKET-0288,Low,Open,Software,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-11-11,,alice_k,2025-11-11 17:43:37
+TICKET-0289,High,Pending,Access,Issue detected with server.,User reported intermittent connectivity issues.,2025-08-13,,alice_k,2025-08-13 17:43:37
+TICKET-0290,High,Resolved,Access,Issue detected with server.,User reported intermittent connectivity issues.,2025-06-07,2025-06-09,alice_k,2025-06-07 17:43:37
+TICKET-0291,Low,In Progress,Software,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-11-15,,bdoe,2025-11-15 17:43:37
+TICKET-0292,High,Closed,Access,Issue detected with server.,User reported intermittent connectivity issues.,2025-10-01,2025-10-04,bdoe,2025-10-01 17:43:37
+TICKET-0293,Medium,Pending,Network,Issue detected with email.,User reported intermittent connectivity issues.,2025-07-11,,admin,2025-07-11 17:43:37
+TICKET-0294,High,Closed,Hardware,Issue detected with printer.,User reported intermittent connectivity issues.,2025-11-24,2025-11-28,rohit_r,2025-11-24 17:43:37
+TICKET-0295,Low,Open,Network,Issue detected with printer.,User reported intermittent connectivity issues.,2025-09-20,,rohit_r,2025-09-20 17:43:37
+TICKET-0296,High,Pending,Access,Issue detected with email.,User reported intermittent connectivity issues.,2025-08-24,,admin,2025-08-24 17:43:37
+TICKET-0297,High,Resolved,Software,Issue detected with server.,User reported intermittent connectivity issues.,2025-11-11,2025-11-14,bdoe,2025-11-11 17:43:37
+TICKET-0298,Medium,Pending,Access,Issue detected with server.,User reported intermittent connectivity issues.,2025-09-06,,jsmith,2025-09-06 17:43:37
+TICKET-0299,Low,In Progress,Network,Issue detected with printer.,User reported intermittent connectivity issues.,2025-08-24,,bdoe,2025-08-24 17:43:37
+TICKET-0300,Low,In Progress,Access,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-07-12,,rohit_r,2025-07-12 17:43:37
+TICKET-0301,Low,Open,Access,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-06-30,,alice_k,2025-06-30 17:43:37
+TICKET-0302,Medium,In Progress,Hardware,Issue detected with email.,User reported intermittent connectivity issues.,2025-08-30,,admin,2025-08-30 17:43:37
+TICKET-0303,Medium,Closed,Network,Issue detected with printer.,User reported intermittent connectivity issues.,2025-11-08,2025-11-09,alice_k,2025-11-08 17:43:37
+TICKET-0304,Medium,Pending,Network,Issue detected with server.,User reported intermittent connectivity issues.,2025-09-01,,admin,2025-09-01 17:43:37
+TICKET-0305,High,Open,Software,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-11-05,,alice_k,2025-11-05 17:43:37
+TICKET-0306,Medium,In Progress,Software,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-10-11,,admin,2025-10-11 17:43:37
+TICKET-0307,Medium,Pending,Network,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-09-04,,rohit_r,2025-09-04 17:43:37
+TICKET-0308,Medium,Resolved,Software,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-10-01,2025-10-02,admin,2025-10-01 17:43:37
+TICKET-0309,High,Closed,Hardware,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-11-30,2025-12-04,alice_k,2025-11-30 17:43:37
+TICKET-0310,Low,Resolved,Access,Issue detected with server.,User reported intermittent connectivity issues.,2025-08-06,2025-08-08,admin,2025-08-06 17:43:37
+TICKET-0311,High,Closed,Access,Issue detected with printer.,User reported intermittent connectivity issues.,2025-10-26,2025-10-31,alice_k,2025-10-26 17:43:37
+TICKET-0312,Low,Resolved,Software,Issue detected with server.,User reported intermittent connectivity issues.,2025-06-28,2025-07-02,system_monitor,2025-06-28 17:43:37
+TICKET-0313,Low,Resolved,Network,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-08-09,2025-08-12,jsmith,2025-08-09 17:43:37
+TICKET-0314,High,Resolved,Software,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-07-24,2025-07-26,jsmith,2025-07-24 17:43:37
+TICKET-0315,Low,Closed,Hardware,Issue detected with server.,User reported intermittent connectivity issues.,2025-10-05,2025-10-10,rohit_r,2025-10-05 17:43:37
+TICKET-0316,Low,In Progress,Hardware,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-07-17,,system_monitor,2025-07-17 17:43:37
+TICKET-0317,Medium,Open,Access,Issue detected with server.,User reported intermittent connectivity issues.,2025-09-13,,alice_k,2025-09-13 17:43:37
+TICKET-0318,Medium,Open,Hardware,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-10-24,,system_monitor,2025-10-24 17:43:37
+TICKET-0319,High,Resolved,Software,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-06-25,2025-06-26,admin,2025-06-25 17:43:37
+TICKET-0320,Low,In Progress,Software,Issue detected with printer.,User reported intermittent connectivity issues.,2025-11-27,,admin,2025-11-27 17:43:37
+TICKET-0321,Medium,In Progress,Software,Issue detected with printer.,User reported intermittent connectivity issues.,2025-09-02,,admin,2025-09-02 17:43:37
+TICKET-0322,Low,Closed,Access,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-10-01,2025-10-04,bdoe,2025-10-01 17:43:37
+TICKET-0323,Medium,Pending,Network,Issue detected with email.,User reported intermittent connectivity issues.,2025-08-10,,alice_k,2025-08-10 17:43:37
+TICKET-0324,Medium,Closed,Hardware,Issue detected with server.,User reported intermittent connectivity issues.,2025-09-05,2025-09-07,jsmith,2025-09-05 17:43:37
+TICKET-0325,Low,Closed,Hardware,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-11-30,2025-12-02,bdoe,2025-11-30 17:43:37
+TICKET-0326,High,Closed,Hardware,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-10-06,2025-10-07,bdoe,2025-10-06 17:43:37
+TICKET-0327,Low,In Progress,Access,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-08-04,,rohit_r,2025-08-04 17:43:37
+TICKET-0328,Low,Closed,Hardware,Issue detected with printer.,User reported intermittent connectivity issues.,2025-06-10,2025-06-12,jsmith,2025-06-10 17:43:37
+TICKET-0329,Low,Closed,Network,Issue detected with email.,User reported intermittent connectivity issues.,2025-10-24,2025-10-26,admin,2025-10-24 17:43:37
+TICKET-0330,Medium,Open,Access,Issue detected with printer.,User reported intermittent connectivity issues.,2025-09-24,,bdoe,2025-09-24 17:43:37
+TICKET-0331,High,Closed,Access,Issue detected with server.,User reported intermittent connectivity issues.,2025-08-28,2025-08-29,bdoe,2025-08-28 17:43:37
+TICKET-0332,Medium,Resolved,Hardware,Issue detected with email.,User reported intermittent connectivity issues.,2025-11-11,2025-11-16,admin,2025-11-11 17:43:37
+TICKET-0333,High,Resolved,Hardware,Issue detected with server.,User reported intermittent connectivity issues.,2025-09-10,2025-09-12,bdoe,2025-09-10 17:43:37
+TICKET-0334,High,Resolved,Software,Issue detected with server.,User reported intermittent connectivity issues.,2025-08-13,2025-08-16,jsmith,2025-08-13 17:43:37
+TICKET-0335,Low,Resolved,Hardware,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-07-06,2025-07-09,admin,2025-07-06 17:43:37
+TICKET-0336,High,Closed,Hardware,Issue detected with email.,User reported intermittent connectivity issues.,2025-10-21,2025-10-23,admin,2025-10-21 17:43:37
+TICKET-0337,Low,Open,Network,Issue detected with email.,User reported intermittent connectivity issues.,2025-08-20,,admin,2025-08-20 17:43:37
+TICKET-0338,High,Closed,Software,Issue detected with printer.,User reported intermittent connectivity issues.,2025-08-22,2025-08-27,rohit_r,2025-08-22 17:43:37
+TICKET-0339,Medium,Resolved,Network,Issue detected with email.,User reported intermittent connectivity issues.,2025-08-28,2025-08-29,alice_k,2025-08-28 17:43:37
+TICKET-0340,Low,Closed,Hardware,Issue detected with server.,User reported intermittent connectivity issues.,2025-11-27,2025-11-29,bdoe,2025-11-27 17:43:37
+TICKET-0341,Low,In Progress,Access,Issue detected with email.,User reported intermittent connectivity issues.,2025-09-23,,alice_k,2025-09-23 17:43:37
+TICKET-0342,High,Resolved,Network,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-07-07,2025-07-10,system_monitor,2025-07-07 17:43:37
+TICKET-0343,Medium,Pending,Access,Issue detected with email.,User reported intermittent connectivity issues.,2025-08-29,,alice_k,2025-08-29 17:43:37
+TICKET-0344,High,Closed,Access,Issue detected with printer.,User reported intermittent connectivity issues.,2025-08-06,2025-08-07,system_monitor,2025-08-06 17:43:37
+TICKET-0345,Low,Resolved,Access,Issue detected with email.,User reported intermittent connectivity issues.,2025-07-01,2025-07-03,bdoe,2025-07-01 17:43:37
+TICKET-0346,Medium,Open,Hardware,Issue detected with email.,User reported intermittent connectivity issues.,2025-10-08,,system_monitor,2025-10-08 17:43:37
+TICKET-0347,High,Resolved,Access,Issue detected with email.,User reported intermittent connectivity issues.,2025-09-09,2025-09-14,system_monitor,2025-09-09 17:43:37
+TICKET-0348,Low,Pending,Software,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-07-09,,bdoe,2025-07-09 17:43:37
+TICKET-0349,Medium,Pending,Hardware,Issue detected with printer.,User reported intermittent connectivity issues.,2025-07-31,,rohit_r,2025-07-31 17:43:37
+TICKET-0350,Medium,Open,Software,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-11-06,,system_monitor,2025-11-06 17:43:37
+TICKET-0351,Low,Closed,Network,Issue detected with printer.,User reported intermittent connectivity issues.,2025-11-08,2025-11-10,rohit_r,2025-11-08 17:43:37
+TICKET-0352,High,Resolved,Software,Issue detected with printer.,User reported intermittent connectivity issues.,2025-07-06,2025-07-11,system_monitor,2025-07-06 17:43:37
+TICKET-0353,Medium,Open,Hardware,Issue detected with printer.,User reported intermittent connectivity issues.,2025-11-27,,jsmith,2025-11-27 17:43:37
+TICKET-0354,Low,Pending,Access,Issue detected with printer.,User reported intermittent connectivity issues.,2025-11-27,,rohit_r,2025-11-27 17:43:37
+TICKET-0355,Low,Open,Software,Issue detected with server.,User reported intermittent connectivity issues.,2025-08-29,,admin,2025-08-29 17:43:37
+TICKET-0356,Low,Pending,Access,Issue detected with email.,User reported intermittent connectivity issues.,2025-06-10,,rohit_r,2025-06-10 17:43:37
+TICKET-0357,High,Pending,Network,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-11-19,,system_monitor,2025-11-19 17:43:37
+TICKET-0358,Medium,Open,Software,Issue detected with server.,User reported intermittent connectivity issues.,2025-10-06,,system_monitor,2025-10-06 17:43:37
+TICKET-0359,Low,Closed,Software,Issue detected with server.,User reported intermittent connectivity issues.,2025-10-23,2025-10-24,bdoe,2025-10-23 17:43:37
+TICKET-0360,Low,In Progress,Software,Issue detected with printer.,User reported intermittent connectivity issues.,2025-11-18,,alice_k,2025-11-18 17:43:37
+TICKET-0361,Low,Open,Hardware,Issue detected with email.,User reported intermittent connectivity issues.,2025-08-10,,rohit_r,2025-08-10 17:43:37
+TICKET-0362,Low,Closed,Software,Issue detected with email.,User reported intermittent connectivity issues.,2025-09-10,2025-09-11,bdoe,2025-09-10 17:43:37
+TICKET-0363,High,Pending,Network,Issue detected with server.,User reported intermittent connectivity issues.,2025-06-19,,alice_k,2025-06-19 17:43:37
+TICKET-0364,High,Pending,Network,Issue detected with email.,User reported intermittent connectivity issues.,2025-09-06,,alice_k,2025-09-06 17:43:37
+TICKET-0365,High,Closed,Access,Issue detected with email.,User reported intermittent connectivity issues.,2025-11-05,2025-11-08,jsmith,2025-11-05 17:43:37
+TICKET-0366,Low,Open,Software,Issue detected with email.,User reported intermittent connectivity issues.,2025-08-23,,alice_k,2025-08-23 17:43:37
+TICKET-0367,Medium,Resolved,Access,Issue detected with email.,User reported intermittent connectivity issues.,2025-10-12,2025-10-13,system_monitor,2025-10-12 17:43:37
+TICKET-0368,Medium,Closed,Network,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-10-25,2025-10-27,admin,2025-10-25 17:43:37
+TICKET-0369,Low,In Progress,Network,Issue detected with email.,User reported intermittent connectivity issues.,2025-07-08,,bdoe,2025-07-08 17:43:37
+TICKET-0370,Low,Closed,Hardware,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-07-17,2025-07-22,jsmith,2025-07-17 17:43:37
+TICKET-0371,Low,In Progress,Network,Issue detected with printer.,User reported intermittent connectivity issues.,2025-08-28,,system_monitor,2025-08-28 17:43:37
+TICKET-0372,Medium,Resolved,Software,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-08-10,2025-08-13,rohit_r,2025-08-10 17:43:37
+TICKET-0373,Low,Closed,Hardware,Issue detected with server.,User reported intermittent connectivity issues.,2025-08-20,2025-08-25,admin,2025-08-20 17:43:37
+TICKET-0374,Low,Pending,Network,Issue detected with email.,User reported intermittent connectivity issues.,2025-11-03,,admin,2025-11-03 17:43:37
+TICKET-0375,Low,In Progress,Access,Issue detected with server.,User reported intermittent connectivity issues.,2025-09-30,,jsmith,2025-09-30 17:43:37
+TICKET-0376,High,In Progress,Software,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-07-22,,alice_k,2025-07-22 17:43:37
+TICKET-0377,Low,Open,Network,Issue detected with server.,User reported intermittent connectivity issues.,2025-10-27,,rohit_r,2025-10-27 17:43:37
+TICKET-0378,High,Pending,Hardware,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-11-26,,system_monitor,2025-11-26 17:43:37
+TICKET-0379,Low,Pending,Software,Issue detected with server.,User reported intermittent connectivity issues.,2025-08-22,,alice_k,2025-08-22 17:43:37
+TICKET-0380,High,Pending,Software,Issue detected with email.,User reported intermittent connectivity issues.,2025-09-05,,rohit_r,2025-09-05 17:43:37
+TICKET-0381,High,Resolved,Hardware,Issue detected with email.,User reported intermittent connectivity issues.,2025-08-05,2025-08-06,admin,2025-08-05 17:43:37
+TICKET-0382,High,Closed,Network,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-06-21,2025-06-25,system_monitor,2025-06-21 17:43:37
+TICKET-0383,High,Resolved,Access,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-10-12,2025-10-16,bdoe,2025-10-12 17:43:37
+TICKET-0384,High,Open,Access,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-07-23,,bdoe,2025-07-23 17:43:37
+TICKET-0385,Medium,Resolved,Hardware,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-09-25,2025-09-30,admin,2025-09-25 17:43:37
+TICKET-0386,High,In Progress,Software,Issue detected with printer.,User reported intermittent connectivity issues.,2025-11-28,,bdoe,2025-11-28 17:43:37
+TICKET-0387,High,Resolved,Network,Issue detected with server.,User reported intermittent connectivity issues.,2025-06-21,2025-06-24,bdoe,2025-06-21 17:43:37
+TICKET-0388,High,In Progress,Access,Issue detected with server.,User reported intermittent connectivity issues.,2025-08-14,,bdoe,2025-08-14 17:43:37
+TICKET-0389,Low,Open,Software,Issue detected with printer.,User reported intermittent connectivity issues.,2025-08-28,,jsmith,2025-08-28 17:43:37
+TICKET-0390,Low,Open,Network,Issue detected with printer.,User reported intermittent connectivity issues.,2025-11-08,,rohit_r,2025-11-08 17:43:37
+TICKET-0391,Medium,Open,Access,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-10-23,,bdoe,2025-10-23 17:43:37
+TICKET-0392,Low,In Progress,Software,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-08-02,,rohit_r,2025-08-02 17:43:37
+TICKET-0393,High,Closed,Network,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-09-12,2025-09-15,jsmith,2025-09-12 17:43:37
+TICKET-0394,Low,Open,Network,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-10-28,,alice_k,2025-10-28 17:43:37
+TICKET-0395,Low,Open,Network,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-06-11,,admin,2025-06-11 17:43:37
+TICKET-0396,Medium,Resolved,Software,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-08-27,2025-08-28,bdoe,2025-08-27 17:43:37
+TICKET-0397,Medium,Resolved,Access,Issue detected with server.,User reported intermittent connectivity issues.,2025-11-09,2025-11-11,system_monitor,2025-11-09 17:43:37
+TICKET-0398,High,In Progress,Access,Issue detected with printer.,User reported intermittent connectivity issues.,2025-09-03,,system_monitor,2025-09-03 17:43:37
+TICKET-0399,Medium,Closed,Access,Issue detected with server.,User reported intermittent connectivity issues.,2025-09-30,2025-10-05,bdoe,2025-09-30 17:43:37
+TICKET-0400,Medium,Closed,Network,Issue detected with server.,User reported intermittent connectivity issues.,2025-10-22,2025-10-25,bdoe,2025-10-22 17:43:37
+TICKET-0401,High,Pending,Hardware,Issue detected with email.,User reported intermittent connectivity issues.,2025-11-13,,alice_k,2025-11-13 17:43:37
+TICKET-0402,Low,Resolved,Hardware,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-10-11,2025-10-13,bdoe,2025-10-11 17:43:37
+TICKET-0403,Medium,Closed,Software,Issue detected with printer.,User reported intermittent connectivity issues.,2025-08-25,2025-08-26,alice_k,2025-08-25 17:43:37
+TICKET-0404,High,Resolved,Access,Issue detected with server.,User reported intermittent connectivity issues.,2025-07-21,2025-07-25,admin,2025-07-21 17:43:37
+TICKET-0405,High,Pending,Network,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-11-24,,alice_k,2025-11-24 17:43:37
+TICKET-0406,High,In Progress,Software,Issue detected with email.,User reported intermittent connectivity issues.,2025-09-24,,bdoe,2025-09-24 17:43:37
+TICKET-0407,Medium,In Progress,Access,Issue detected with email.,User reported intermittent connectivity issues.,2025-09-10,,alice_k,2025-09-10 17:43:37
+TICKET-0408,Medium,Closed,Access,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-08-27,2025-08-28,admin,2025-08-27 17:43:37
+TICKET-0409,Low,In Progress,Access,Issue detected with server.,User reported intermittent connectivity issues.,2025-07-02,,system_monitor,2025-07-02 17:43:37
+TICKET-0410,High,In Progress,Software,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-08-19,,system_monitor,2025-08-19 17:43:37
+TICKET-0411,High,In Progress,Network,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-06-30,,jsmith,2025-06-30 17:43:37
+TICKET-0412,Medium,In Progress,Access,Issue detected with printer.,User reported intermittent connectivity issues.,2025-06-28,,admin,2025-06-28 17:43:37
+TICKET-0413,Medium,Resolved,Hardware,Issue detected with printer.,User reported intermittent connectivity issues.,2025-10-10,2025-10-11,admin,2025-10-10 17:43:37
+TICKET-0414,Medium,Resolved,Hardware,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-08-31,2025-09-05,jsmith,2025-08-31 17:43:37
+TICKET-0415,High,Pending,Hardware,Issue detected with email.,User reported intermittent connectivity issues.,2025-06-30,,admin,2025-06-30 17:43:37
+TICKET-0416,Low,Resolved,Hardware,Issue detected with email.,User reported intermittent connectivity issues.,2025-07-03,2025-07-05,rohit_r,2025-07-03 17:43:37
+TICKET-0417,High,Open,Hardware,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-11-29,,system_monitor,2025-11-29 17:43:37
+TICKET-0418,Low,Pending,Access,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-11-05,,bdoe,2025-11-05 17:43:37
+TICKET-0419,High,In Progress,Access,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-06-23,,jsmith,2025-06-23 17:43:37
+TICKET-0420,High,Open,Network,Issue detected with email.,User reported intermittent connectivity issues.,2025-07-25,,alice_k,2025-07-25 17:43:37
+TICKET-0421,Medium,Closed,Access,Issue detected with printer.,User reported intermittent connectivity issues.,2025-10-04,2025-10-07,alice_k,2025-10-04 17:43:37
+TICKET-0422,High,Open,Hardware,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-08-26,,jsmith,2025-08-26 17:43:37
+TICKET-0423,Medium,Closed,Hardware,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-11-11,2025-11-13,bdoe,2025-11-11 17:43:37
+TICKET-0424,Low,Resolved,Hardware,Issue detected with server.,User reported intermittent connectivity issues.,2025-06-13,2025-06-14,jsmith,2025-06-13 17:43:37
+TICKET-0425,Medium,Pending,Network,Issue detected with printer.,User reported intermittent connectivity issues.,2025-06-12,,rohit_r,2025-06-12 17:43:37
+TICKET-0426,High,Resolved,Hardware,Issue detected with printer.,User reported intermittent connectivity issues.,2025-08-15,2025-08-17,alice_k,2025-08-15 17:43:37
+TICKET-0427,Medium,Closed,Software,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-09-27,2025-09-28,alice_k,2025-09-27 17:43:37
+TICKET-0428,Low,Closed,Hardware,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-06-27,2025-07-01,bdoe,2025-06-27 17:43:37
+TICKET-0429,High,Resolved,Access,Issue detected with server.,User reported intermittent connectivity issues.,2025-11-30,2025-12-03,rohit_r,2025-11-30 17:43:37
+TICKET-0430,High,Resolved,Hardware,Issue detected with email.,User reported intermittent connectivity issues.,2025-11-06,2025-11-09,bdoe,2025-11-06 17:43:37
+TICKET-0431,High,Open,Hardware,Issue detected with printer.,User reported intermittent connectivity issues.,2025-10-22,,jsmith,2025-10-22 17:43:37
+TICKET-0432,Medium,In Progress,Access,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-10-01,,rohit_r,2025-10-01 17:43:37
+TICKET-0433,Medium,In Progress,Software,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-10-07,,alice_k,2025-10-07 17:43:37
+TICKET-0434,Medium,Resolved,Hardware,Issue detected with server.,User reported intermittent connectivity issues.,2025-10-09,2025-10-10,alice_k,2025-10-09 17:43:37
+TICKET-0435,High,Open,Access,Issue detected with email.,User reported intermittent connectivity issues.,2025-11-28,,rohit_r,2025-11-28 17:43:37
+TICKET-0436,Low,In Progress,Hardware,Issue detected with server.,User reported intermittent connectivity issues.,2025-08-14,,system_monitor,2025-08-14 17:43:37
+TICKET-0437,Medium,Resolved,Hardware,Issue detected with email.,User reported intermittent connectivity issues.,2025-07-04,2025-07-08,jsmith,2025-07-04 17:43:37
+TICKET-0438,Medium,Open,Hardware,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-07-19,,bdoe,2025-07-19 17:43:37
+TICKET-0439,High,Resolved,Access,Issue detected with email.,User reported intermittent connectivity issues.,2025-11-04,2025-11-07,bdoe,2025-11-04 17:43:37
+TICKET-0440,High,Closed,Access,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-06-17,2025-06-19,jsmith,2025-06-17 17:43:37
+TICKET-0441,Low,Closed,Software,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-08-06,2025-08-07,system_monitor,2025-08-06 17:43:37
+TICKET-0442,High,Pending,Software,Issue detected with printer.,User reported intermittent connectivity issues.,2025-07-18,,jsmith,2025-07-18 17:43:37
+TICKET-0443,Medium,Resolved,Software,Issue detected with printer.,User reported intermittent connectivity issues.,2025-10-28,2025-10-30,admin,2025-10-28 17:43:37
+TICKET-0444,High,Pending,Software,Issue detected with server.,User reported intermittent connectivity issues.,2025-11-05,,admin,2025-11-05 17:43:37
+TICKET-0445,High,Pending,Network,Issue detected with server.,User reported intermittent connectivity issues.,2025-07-04,,admin,2025-07-04 17:43:37
+TICKET-0446,High,Pending,Software,Issue detected with server.,User reported intermittent connectivity issues.,2025-06-24,,bdoe,2025-06-24 17:43:37
+TICKET-0447,Medium,Closed,Access,Issue detected with printer.,User reported intermittent connectivity issues.,2025-09-22,2025-09-26,bdoe,2025-09-22 17:43:37
+TICKET-0448,High,In Progress,Network,Issue detected with server.,User reported intermittent connectivity issues.,2025-09-19,,alice_k,2025-09-19 17:43:37
+TICKET-0449,High,Pending,Network,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-10-16,,bdoe,2025-10-16 17:43:37
+TICKET-0450,Medium,Closed,Access,Issue detected with server.,User reported intermittent connectivity issues.,2025-11-19,2025-11-23,jsmith,2025-11-19 17:43:37
+TICKET-0451,Medium,Resolved,Hardware,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-11-01,2025-11-05,jsmith,2025-11-01 17:43:37
+TICKET-0452,Medium,Resolved,Hardware,Issue detected with server.,User reported intermittent connectivity issues.,2025-09-18,2025-09-23,jsmith,2025-09-18 17:43:37
+TICKET-0453,Low,Closed,Hardware,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-06-23,2025-06-24,alice_k,2025-06-23 17:43:37
+TICKET-0454,Medium,In Progress,Software,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-09-26,,rohit_r,2025-09-26 17:43:37
+TICKET-0455,High,Open,Access,Issue detected with server.,User reported intermittent connectivity issues.,2025-10-16,,bdoe,2025-10-16 17:43:37
+TICKET-0456,Low,Closed,Access,Issue detected with server.,User reported intermittent connectivity issues.,2025-09-12,2025-09-17,alice_k,2025-09-12 17:43:37
+TICKET-0457,High,Resolved,Network,Issue detected with server.,User reported intermittent connectivity issues.,2025-10-14,2025-10-19,bdoe,2025-10-14 17:43:37
+TICKET-0458,High,Resolved,Network,Issue detected with server.,User reported intermittent connectivity issues.,2025-09-26,2025-10-01,system_monitor,2025-09-26 17:43:37
+TICKET-0459,High,In Progress,Hardware,Issue detected with email.,User reported intermittent connectivity issues.,2025-10-02,,admin,2025-10-02 17:43:37
+TICKET-0460,Medium,In Progress,Network,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-10-21,,rohit_r,2025-10-21 17:43:37
+TICKET-0461,Low,Resolved,Network,Issue detected with printer.,User reported intermittent connectivity issues.,2025-09-07,2025-09-08,jsmith,2025-09-07 17:43:37
+TICKET-0462,High,Closed,Network,Issue detected with email.,User reported intermittent connectivity issues.,2025-09-28,2025-09-29,rohit_r,2025-09-28 17:43:37
+TICKET-0463,High,Resolved,Access,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-09-27,2025-10-02,alice_k,2025-09-27 17:43:37
+TICKET-0464,High,Resolved,Network,Issue detected with server.,User reported intermittent connectivity issues.,2025-08-07,2025-08-11,admin,2025-08-07 17:43:37
+TICKET-0465,Low,Open,Access,Issue detected with email.,User reported intermittent connectivity issues.,2025-09-08,,alice_k,2025-09-08 17:43:37
+TICKET-0466,Medium,Resolved,Software,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-08-03,2025-08-08,alice_k,2025-08-03 17:43:37
+TICKET-0467,Medium,Resolved,Hardware,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-08-14,2025-08-18,bdoe,2025-08-14 17:43:37
+TICKET-0468,Low,Pending,Network,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-10-07,,bdoe,2025-10-07 17:43:37
+TICKET-0469,Medium,Open,Hardware,Issue detected with server.,User reported intermittent connectivity issues.,2025-06-13,,system_monitor,2025-06-13 17:43:37
+TICKET-0470,Low,Closed,Hardware,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-06-26,2025-06-29,admin,2025-06-26 17:43:37
+TICKET-0471,Low,Resolved,Hardware,Issue detected with server.,User reported intermittent connectivity issues.,2025-07-14,2025-07-18,admin,2025-07-14 17:43:37
+TICKET-0472,Low,Closed,Network,Issue detected with server.,User reported intermittent connectivity issues.,2025-07-05,2025-07-10,rohit_r,2025-07-05 17:43:37
+TICKET-0473,Low,Resolved,Access,Issue detected with printer.,User reported intermittent connectivity issues.,2025-09-01,2025-09-04,bdoe,2025-09-01 17:43:37
+TICKET-0474,Low,Closed,Hardware,Issue detected with server.,User reported intermittent connectivity issues.,2025-08-18,2025-08-20,admin,2025-08-18 17:43:37
+TICKET-0475,Medium,Closed,Network,Issue detected with email.,User reported intermittent connectivity issues.,2025-09-08,2025-09-13,admin,2025-09-08 17:43:37
+TICKET-0476,Medium,Closed,Software,Issue detected with printer.,User reported intermittent connectivity issues.,2025-07-25,2025-07-26,jsmith,2025-07-25 17:43:37
+TICKET-0477,High,Closed,Software,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-11-26,2025-11-27,alice_k,2025-11-26 17:43:37
+TICKET-0478,High,Pending,Access,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-10-28,,alice_k,2025-10-28 17:43:37
+TICKET-0479,High,Pending,Software,Issue detected with email.,User reported intermittent connectivity issues.,2025-08-09,,bdoe,2025-08-09 17:43:37
+TICKET-0480,High,Resolved,Access,Issue detected with server.,User reported intermittent connectivity issues.,2025-08-18,2025-08-20,jsmith,2025-08-18 17:43:37
+TICKET-0481,Medium,In Progress,Access,Issue detected with server.,User reported intermittent connectivity issues.,2025-07-17,,rohit_r,2025-07-17 17:43:37
+TICKET-0482,High,Closed,Hardware,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-09-08,2025-09-09,rohit_r,2025-09-08 17:43:37
+TICKET-0483,Low,In Progress,Hardware,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-11-15,,jsmith,2025-11-15 17:43:37
+TICKET-0484,Medium,Resolved,Access,Issue detected with printer.,User reported intermittent connectivity issues.,2025-11-05,2025-11-10,bdoe,2025-11-05 17:43:37
+TICKET-0485,High,Open,Software,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-06-16,,rohit_r,2025-06-16 17:43:37
+TICKET-0486,High,Closed,Hardware,Issue detected with server.,User reported intermittent connectivity issues.,2025-11-02,2025-11-03,system_monitor,2025-11-02 17:43:37
+TICKET-0487,Medium,Closed,Access,Issue detected with printer.,User reported intermittent connectivity issues.,2025-07-05,2025-07-08,bdoe,2025-07-05 17:43:37
+TICKET-0488,Low,Resolved,Hardware,Issue detected with printer.,User reported intermittent connectivity issues.,2025-11-26,2025-11-27,jsmith,2025-11-26 17:43:37
+TICKET-0489,Medium,Closed,Software,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-06-20,2025-06-25,admin,2025-06-20 17:43:37
+TICKET-0490,Medium,Resolved,Network,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-10-31,2025-11-01,alice_k,2025-10-31 17:43:37
+TICKET-0491,High,In Progress,Network,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-10-09,,jsmith,2025-10-09 17:43:37
+TICKET-0492,Low,In Progress,Software,Issue detected with printer.,User reported intermittent connectivity issues.,2025-10-07,,alice_k,2025-10-07 17:43:37
+TICKET-0493,Medium,In Progress,Access,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-10-20,,system_monitor,2025-10-20 17:43:37
+TICKET-0494,High,Open,Access,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-06-08,,system_monitor,2025-06-08 17:43:37
+TICKET-0495,Medium,Pending,Access,Issue detected with printer.,User reported intermittent connectivity issues.,2025-09-06,,alice_k,2025-09-06 17:43:37
+TICKET-0496,Medium,Resolved,Software,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-10-29,2025-11-02,rohit_r,2025-10-29 17:43:37
+TICKET-0497,Medium,Closed,Network,Issue detected with printer.,User reported intermittent connectivity issues.,2025-09-19,2025-09-23,jsmith,2025-09-19 17:43:37
+TICKET-0498,Low,Open,Access,Issue detected with printer.,User reported intermittent connectivity issues.,2025-07-17,,alice_k,2025-07-17 17:43:37
+TICKET-0499,Medium,Resolved,Hardware,Issue detected with laptop.,User reported intermittent connectivity issues.,2025-09-25,2025-09-26,bdoe,2025-09-25 17:43:37
+TICKET-0500,Medium,Resolved,Hardware,Issue detected with vpn.,User reported intermittent connectivity issues.,2025-09-20,2025-09-22,bdoe,2025-09-20 17:43:37
